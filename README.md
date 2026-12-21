@@ -53,3 +53,13 @@ Edit files in `src`, never in `_site`: `_site` is the built site, and every rebu
 - The preview picture is a project's first photo, or `src/images/headshot.jpg` for every other page. Pictures and full links only appear once `url` in `site.json` is set.
 - The homepage headshot goes in `src/images/headshot.jpg` (any shape; it's cropped to a circle).
 - The tab icon is `src/favicon.svg`. The "Page not found" page is `src/404.md`; GitHub Pages, Netlify and Cloudflare Pages all use it automatically.
+
+## Publishing
+
+The site is live at https://5weiss.github.io, from the GitHub repo `5weiss/5weiss.github.io`. Every push to `main` rebuilds and republishes it (`.github/workflows/deploy.yml`, about a minute). To publish your changes:
+
+    git add -A
+    git commit -m "What you changed"
+    git push
+
+(or use the Source Control panel in VS Code). Drafts (`draft: true`) are never published. Check a deploy at https://github.com/5weiss/5weiss.github.io/actions. When you get a domain, put it in `url` in `src/_data/site.json` and add it under the repo's Settings → Pages.
