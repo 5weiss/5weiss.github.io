@@ -1,0 +1,11 @@
+---
+layout: base.njk
+---
+<p class="back"><a href="/writing/">← All writing</a></p>
+
+<article class="page post">
+  <h1>{{ title }}</h1>
+  <p class="meta">{{ page.date | readableDate }}{% if draft %} · <span class="draft-badge">Draft</span>{% endif %}</p>
+
+  {{ content | safe }}
+</article>

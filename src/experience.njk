@@ -1,0 +1,46 @@
+---
+layout: base.njk
+title: Experience
+description: "Samantha Weiss's education, research, teaching, and work experience."
+permalink: /experience/
+---
+
+<h1>Experience</h1>
+
+{#- Education, jobs and skills come from src/_data/education.json, experience.json and skills.json. -#}
+
+<h2 class="section first">Education</h2>
+<ul class="entries jobs">
+  {% for school in education %}
+  <li>
+    <h3>{{ school.school }}</h3>
+    <p class="meta">{{ school.degree }} · {{ school.dates }}</p>
+    {% if school.notes %}<p>{{ school.notes }}</p>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+<p class="more"><a href="/classes/">Classes I've taken →</a></p>
+
+<h2 class="section">Research, teaching &amp; work</h2>
+<ul class="entries jobs">
+  {% for job in experience %}
+  <li>
+    <h3>{{ job.role }}</h3>
+    <p class="meta">{{ job.org }} · {{ job.dates }}</p>
+    {% if job.description %}<p>{{ job.description }}</p>{% endif %}
+    {% if job.points %}
+    <ul>
+      {% for point in job.points %}<li>{{ point }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+  </li>
+  {% endfor %}
+</ul>
+
+<h2 class="section">Skills</h2>
+<dl class="skills">
+  {% for group in skills %}
+  <dt>{{ group.label }}</dt>
+  <dd>{{ group.items }}</dd>
+  {% endfor %}
+</dl>

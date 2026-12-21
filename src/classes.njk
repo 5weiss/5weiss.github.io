@@ -1,0 +1,26 @@
+---
+layout: base.njk
+title: Classes
+description: "Classes Samantha Weiss has taken in EECS, math, and physics."
+permalink: /classes/
+---
+
+<h1>Classes</h1>
+
+<h2>UC Berkeley</h2>
+<ul>
+  {% for course in classes.berkeley %}
+  <li><strong>{{ course.code }}</strong>{% if course.title %} – {{ course.title }}{% endif %}</li>
+  {% endfor %}
+</ul>
+
+<h2>Concurrent Enrollment</h2>
+<p>Received three associate degrees while in high school: Math, Physics, and Liberal Arts</p>
+{% for group in classes.concurrentEnrollment %}
+<p class="college">{{ group.college }}</p>
+<ul class="course-list">
+  {% for course in group.courses %}
+  <li><span class="code">{{ course.code }}</span> – {{ course.title }}</li>
+  {% endfor %}
+</ul>
+{% endfor %}

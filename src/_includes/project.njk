@@ -1,0 +1,19 @@
+---
+layout: base.njk
+---
+{#- Meta line, outside link and "code" links come from src/_data/projects.json (the entry whose "page" is this page's URL). -#}
+{%- set info = projects | projectFor(page.url) -%}
+
+<p class="back"><a href="/projects/">← All projects</a></p>
+
+<article class="project-page">
+  <h1>{{ title }}</h1>
+  {% if info.meta %}<p class="meta">{{ info.meta }}</p>{% endif %}
+  {% if info.url or info.code %}<p class="links">
+    {%- if info.url %}<a href="{{ info.url }}">{{ info.linkText or "Visit" }} →</a>{% endif %}
+    {%- if info.url and info.code %}<br>{% endif %}
+    {%- if info.code %}Code: {% for repo in info.code %}<a href="{{ repo.url }}">{{ repo.label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}{% endif -%}
+  </p>{% endif %}
+
+  {{ content | safe }}
+</article>

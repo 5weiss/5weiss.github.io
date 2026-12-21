@@ -1,0 +1,222 @@
+{
+  "berkeley": [
+    {
+      "code": "ELENG 64",
+      "title": "Introduction to Circuits & Devices"
+    },
+    {
+      "code": "CS 70",
+      "title": "Discrete Mathematics and Probability Theory"
+    },
+    {
+      "code": "CS 61A",
+      "title": "The Structure and Interpretation of Computer Programs"
+    },
+    {
+      "code": "EDSTEM 82",
+      "title": "K-8 Teaching and Inquiry-Based Lesson Design in the Science and Mathematics Classroom"
+    },
+    {
+      "code": "HOPE",
+      "title": "Hands-On PCB Engineering"
+    }
+  ],
+  "concurrentEnrollment": [
+    {
+      "college": "Canada College",
+      "courses": [
+        {
+          "code": "CHEM 210",
+          "title": "General Chemistry I"
+        },
+        {
+          "code": "CIS 118",
+          "title": "Intro to Computer Science"
+        },
+        {
+          "code": "CIS 250",
+          "title": "Intro to Object-Oriented Programming: C++"
+        },
+        {
+          "code": "ENGR 230",
+          "title": "Statics"
+        },
+        {
+          "code": "ENGR 260",
+          "title": "Circuits and Devices"
+        },
+        {
+          "code": "LIBR 100",
+          "title": "Intro to Information Research (Honors)"
+        },
+        {
+          "code": "MATH 225",
+          "title": "Path to Calculus"
+        }
+      ]
+    },
+    {
+      "college": "College of San Mateo",
+      "courses": [
+        {
+          "code": "BIOL 110",
+          "title": "Principles of Biology"
+        },
+        {
+          "code": "CIS 117",
+          "title": "Python Programming"
+        },
+        {
+          "code": "CIS 121",
+          "title": "UNIX/Linux"
+        },
+        {
+          "code": "CIS 151",
+          "title": "Computer Networking"
+        },
+        {
+          "code": "CIS 400",
+          "title": "Probability for Computing"
+        },
+        {
+          "code": "CIS 501",
+          "title": "Data Structures: Python"
+        },
+        {
+          "code": "ENGL 110",
+          "title": "Composition, Literature & Critical Thinking"
+        },
+        {
+          "code": "PHYS 250",
+          "title": "Physics with Calculus I"
+        },
+        {
+          "code": "PHYS 260",
+          "title": "Physics with Calculus II"
+        },
+        {
+          "code": "PLSC 210",
+          "title": "American Politics"
+        }
+      ]
+    },
+    {
+      "college": "DeAnza College",
+      "courses": [
+        {
+          "code": "CIS 022C",
+          "title": "Data Abstraction & Structures"
+        },
+        {
+          "code": "CIS D21JA",
+          "title": "Intro to x86 Assembly Language"
+        },
+        {
+          "code": "ITAL 001",
+          "title": "Elementary Italian I"
+        },
+        {
+          "code": "ITAL 002",
+          "title": "Elementary Italian II"
+        },
+        {
+          "code": "ITAL 003",
+          "title": "Elementary Italian III"
+        },
+        {
+          "code": "MATH 023",
+          "title": "Engineering Statistics"
+        }
+      ]
+    },
+    {
+      "college": "Foothill College",
+      "courses": [
+        {
+          "code": "CS 053C",
+          "title": "Ethical Hacking"
+        }
+      ]
+    },
+    {
+      "college": "Laney College",
+      "courses": [
+        {
+          "code": "MATH 100",
+          "title": "Mathematics for AI"
+        }
+      ]
+    },
+    {
+      "college": "Merritt College",
+      "courses": [
+        {
+          "code": "MATH 3A",
+          "title": "Calculus I"
+        }
+      ]
+    },
+    {
+      "college": "Skyline College",
+      "courses": [
+        {
+          "code": "ART 102",
+          "title": "History of Art II"
+        },
+        {
+          "code": "CIS 257",
+          "title": "Intro to Microcontrollers with C/C++"
+        },
+        {
+          "code": "ECON 100",
+          "title": "Principles of Macroeconomics"
+        },
+        {
+          "code": "ETHN 109",
+          "title": "Borders and Crossings"
+        },
+        {
+          "code": "HIST 201",
+          "title": "United States History I"
+        },
+        {
+          "code": "HIST 202",
+          "title": "United States History II"
+        },
+        {
+          "code": "PHIL 240",
+          "title": "Introduction to Ethics"
+        },
+        {
+          "code": "PHYS 270",
+          "title": "Physics with Calculus III"
+        }
+      ]
+    },
+    {
+      "college": "West Valley College",
+      "courses": [
+        {
+          "code": "COMM 004",
+          "title": "Small Group Discussion"
+        },
+        {
+          "code": "ENGL 001A",
+          "title": "English Composition"
+        },
+        {
+          "code": "MATH 004A",
+          "title": "Intermediate Calculus"
+        },
+        {
+          "code": "MATH 004B",
+          "title": "Differential Equations"
+        },
+        {
+          "code": "MATH 004C",
+          "title": "Linear Algebra"
+        }
+      ]
+    }
+  ]
+}

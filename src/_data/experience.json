@@ -1,0 +1,41 @@
+[
+  {
+    "role": "Student Researcher",
+    "org": "Prof. Amin Jazaeri (URAP)",
+    "dates": "Aug 2026 – Present",
+    "description": "Designing custom circuitry for remote lab experiments. Currently working on a platform to remotely control microscopes; processes video, "
+  },
+  {
+    "role": "Math Tutor, TA for 52 Adjunct",
+    "org": "Student Learning Center, UC Berkeley",
+    "dates": "Aug 2026 – Present",
+    "description": "Tutoring students in Math 51, 52, and 54; hands-on support for the adjunct Math 52 course."
+  },
+  {
+    "role": "Makerspace Supervisor",
+    "org": "City of Redwood City",
+    "dates": "May 2026 – Aug 2026",
+    "description": "Ran the Redwood City Library Makerspace: operated and maintained 3D printers, laser cutters, and more; taught people of all ages to use the equipment; and ran robotics classes with curriculum and lessons I built from scratch."
+  },
+  {
+    "role": "IT Intern",
+    "org": "Design Tech High School",
+    "dates": "Aug 2024 – Jun 2026",
+    "description": "Repaired laptops and computers, supervised network upgrades and installation, managed support tickets, and led small-group repairs and upgrades."
+  },
+  {
+    "role": "Student Lead",
+    "org": "Concurrent Enrollment Program",
+    "dates": "Aug 2023 – Jul 2026",
+    "description": "Led the student concurrent enrollment program: helped students apply, plan schedules, register for classes, and earn degrees. Assisted the counseling department with outreach, informational presentations, and research into course offerings."
+  },
+  {
+    "role": "Website Manager, Programmer & Impact Team",
+    "org": "FRC Robotics, Team 5940",
+    "dates": "Aug 2023 – Jul 2026",
+    "points": [
+      "Website manager and programmer (Aug 2023 – Jul 2025), where I ",
+      "Impact Team (Aug 2024 – Jul 2026): led 15+ STEM workshops a year at local libraries for younger kids, and set up a partnership with local charter schools to bring STEM workshops to ESL students."
+    ]
+  }
+]

@@ -1,0 +1,214 @@
+[
+  {
+    "title": "Remote-Controlled Microscope",
+    "page": "/projects/microscope/",
+    "code": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/5weiss/microscope-control"
+      }
+    ],
+    "meta": "Undergraduate research (URAP) with Prof. Amin Jazaeri · Fall 2026 – present",
+    "summary": "A lab microscope you can run from a browser: live video, motorized stage and focus, and autofocus, on a Raspberry Pi and an Arduino.",
+    "images": [
+      "microscope/hero",
+      "microscope/sample-1",
+      "microscope/sample-2"
+    ],
+    "points": [
+      "Wired an Arduino Nano to three stepper drivers for panning and focus, and wrote its firmware: a small serial command set with smooth acceleration, plus jog commands that time out so the motors stop on their own if the app crashes or the cable drops",
+      "Built the web app in Python (FastAPI, OpenCV): live video beside the stage controls, a smooth and a sharp viewing mode, brightness and white balance, full-resolution snapshots and a photo gallery",
+      "Wrote autofocus: it steps the focus motor through a range, scores each frame's sharpness, and narrows in with finer passes, always approaching from below so slack in the gears doesn't throw it off",
+      "Made it reachable from my other devices over Tailscale, with a lighter stream for watching remotely"
+    ]
+  },
+  {
+    "title": "Digi-Keymera: Digital Camera PCB",
+    "page": "/projects/camera-pcb/",
+    "meta": "IEEE HOPE, UC Berkeley · Fall 2026 · team project",
+    "summary": "A handheld digital camera designed from scratch: ESP32-S3, 5 MP camera, screen and microSD on a custom two-layer board, plus the firmware to run it.",
+    "images": [
+      "camera-pcb/hero",
+      "camera-pcb/layout-front",
+      "camera-pcb/shot-1"
+    ],
+    "points": [
+      "Designed the schematic and two-layer board around an ESP32-S3, a 5 MP OV5640 camera, a 320×240 TFT display, a microSD slot and USB-C",
+      "Power stage: battery input, a 3.3 V regulator, and a constant-current driver for a high-power flash LED with its own thermal pad",
+      "Made custom symbols and footprints for parts with no KiCad library, routed with power pours and stitching vias, and passed JLCPCB's manufacturability check",
+      "Brought up the assembled board one subsystem at a time (display at 27 fps, SD card at about 1.4 MB/s), then wrote the camera firmware: live preview, shutter-button photos saved as JPEGs, a settings menu, photo review, and Wi-Fi sharing by QR code"
+    ]
+  },
+  {
+    "title": "Bug: Solving a Board Game for GamesCrafters",
+    "page": "/projects/bug/",
+    "url": "https://nyc.cs.berkeley.edu/uni",
+    "linkText": "Play it on GamesmanUni",
+    "code": [
+      {
+        "label": "solver (GamesmanPy)",
+        "url": "https://github.com/GamesCrafters/GamesmanPy/pull/36"
+      },
+      {
+        "label": "server (GamesCraftersUWAPI)",
+        "url": "https://github.com/GamesCrafters/GamesCraftersUWAPI/pull/127"
+      },
+      {
+        "label": "interface (GamesmanUni)",
+        "url": "https://github.com/GamesCrafters/GamesmanUni/pull/243"
+      }
+    ],
+    "meta": "GamesCrafters, UC Berkeley · Fall 2026 · team of 3",
+    "summary": "Added the hex-grid strategy game Bug to GamesmanUni, where it's solved completely and every move shows whether it wins or loses.",
+    "images": [
+      "bug/hero",
+      "bug/move-values"
+    ],
+    "points": [
+      "Implemented the game in GamesmanPy with two teammates: a 19-cell hex board stored as bitmasks, using the board's rotations and reflections to cut down the positions the solver has to visit",
+      "Wrote how positions are shown: a text-mode hex board for the terminal, and the position strings the web interface draws, including turns that are only partly done",
+      "Lined up the pieces on the board art, fixed position parsing and game replay, and shipped Regular and Misère variants to the live site"
+    ]
+  },
+  {
+    "title": "Homelab Dashboard",
+    "page": "/projects/homelab/",
+    "meta": "Personal project · Fall 2026",
+    "summary": "A live dashboard for every computer on my Tailscale network: status, latency, CPU, memory and disk use, and file sharing between devices, in plain Python.",
+    "images": [
+      "homelab/hero",
+      "homelab/expanded-row"
+    ],
+    "points": [
+      "A server polls Tailscale for each device's status, connection type (direct or relayed) and latency, and serves the page",
+      "A small agent on each Linux machine reports CPU, memory, disk, network, temperature and battery; it runs as a systemd service and listens only on the Tailscale address",
+      "Expandable rows with hour-long charts, availability history and key-expiry dates, plus alerts when a machine runs low on memory, disk or battery or its CPU is maxed out",
+      "File sharing over Taildrop: drag files onto a device to send them, and download what other devices sent; received files always download instead of opening in the page"
+    ]
+  },
+  {
+    "title": "Proxhy: Hypixel Proxy",
+    "page": "/projects/proxhy/",
+    "url": "https://proxhy.com/download/",
+    "linkText": "Download Proxhy",
+    "code": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/proxhyhq/proxhy"
+      }
+    ],
+    "meta": "Open source · small team · 2023 – present",
+    "summary": "An open-source Hypixel proxy that sits between your Minecraft client and the server, adding in-chat stat checks, auto-boop and live game broadcasting.",
+    "images": [
+      "proxhy/hero",
+      "proxhy/feature-1"
+    ],
+    "points": [
+      "Wrote the first in-chat stat check (/sc) for Bed Wars and SkyWars, with level-colored prestige stars and rank tags",
+      "Added auto-boop and a toggle to hide lobby join messages",
+      "Pair-programmed features and tested releases with the team"
+    ]
+  },
+  {
+    "title": "Concurrent Enrollment Handbook",
+    "meta": "Concurrent Enrollment Program · Summer 2026",
+    "summary": "A wiki template a school fills in to answer students' questions about taking college classes in high school: eleven starter articles, school details set once in a single file, and a design styled like school paperwork."
+  },
+  {
+    "title": "Ball Balancer",
+    "meta": "Spring 2026",
+    "summary": "Built and programmed a self-righting ball balancing machine, using a camera to automatically adjust three stepper motors using PID to keep a ball stable on a small platform."
+  },
+  {
+    "title": "Balatro RL model",
+    "meta": "Summer 2025",
+    "summary": "Trained a small reinforcement learning model to play Balatro hands (selecting cards, discarding, and looking at deck state to maximize score). Manu Jhawar took over the project and has made a truly remarkable RL model, achieving the highest full game win rate worldwide."
+  },
+  {
+    "title": "FRC Robotics",
+    "meta": "Team 5940 · 2023 – 2026",
+    "summary": "Ranked 8th of 3,500+ teams worldwide; regional district winners and world division finalists.",
+    "points": [
+      "Led small teams building a swerve drive with PID-controlled motors and sensors",
+      "Built the team's website, which boosted merch sales"
+    ]
+  },
+  {
+    "title": "Canvas integration into Obsidian Notes",
+    "meta": "Spring 2024",
+    "summary": "Built a small web server in TypeScript to automatically fetch assignments and course details from the Canvas REST API to synchronize five Canvas accounts. Scraped details and collected them into one feed for ease of use."
+  },
+  {
+    "title": "This website",
+    "meta": "Fall 2026",
+    "summary": "Lightweight portfolio site built in 11ty"
+  },
+  {
+    "title": "Microcontrollers final project",
+    "meta": "Spring 2026",
+    "summary": "Final project for a microcontrollers class; made a "
+  },
+  {
+    "title": "Stride sensor",
+    "meta": "Spring 2024",
+    "summary": "Arduino equipped with a gyroscope to automatically measure strides. Sent gyroscopic data to a computer to analyze and look for stride anomalies."
+  },
+  {
+    "title": "Coursework Notebooks: Math for AI & Physics 3",
+    "meta": "Fall 2024 – Spring 2025",
+    "summary": "Python notebooks from two classes, built in Google Colab with NumPy, SymPy, scikit-learn and Matplotlib.",
+    "groups": [
+      {
+        "name": "Math for AI (Fall 2024)",
+        "items": [
+          {
+            "title": "SymPy & Null Space",
+            "description": "Symbolic integration with SymPy and checking whether vectors fall in a matrix's null space."
+          },
+          {
+            "title": "SVD",
+            "description": "Decomposed matrices with SVD, including edge cases like the zero matrix and extreme values; examined the shapes of U, Σ and Vᵀ and checked that the singular vectors are orthogonal, watching floating-point error show up."
+          },
+          {
+            "title": "Eigendecomposition",
+            "description": "Decomposed and rebuilt matrices of increasing size; compared AᵀA and AAᵀ (both symmetric, same nonzero eigenvalues) and connected their eigenvalues to the singular values of A."
+          },
+          {
+            "title": "Image Compression",
+            "description": "Turned images into grayscale matrices and compressed them by keeping only the top k singular values."
+          },
+          {
+            "title": "Gradient Descent",
+            "description": "Trained a single sigmoid neuron with gradient descent and visualized how its weights change over iterations."
+          },
+          {
+            "title": "PCA & Statistics for AI",
+            "description": "Ran PCA with scikit-learn, interpreted explained-variance ratios, and looked at where statistics fits in AI."
+          },
+          {
+            "title": "Word Embeddings",
+            "description": "Vector arithmetic on GloVe and word2vec embeddings, like king − man."
+          }
+        ]
+      },
+      {
+        "name": "Physics 3 (Spring 2025, group labs)",
+        "summary": "Simulations of experiments beyond what was feasible in lab, with parameter sweeps checked against expected physical behavior.",
+        "items": [
+          {
+            "title": "X-Ray Diffraction",
+            "description": "Simulated X-ray diffraction to connect crystal lattice structure to the resulting diffraction patterns."
+          },
+          {
+            "title": "Relativistic Particles",
+            "description": "Applied relativistic kinematics to standard-model particles and interpreted particle-detector data."
+          },
+          {
+            "title": "Nuclear Physics",
+            "description": "Modeled radioactive decay, found half-life and decay constant numerically, and simulated decay with the Monte Carlo method."
+          }
+        ]
+      }
+    ]
+  }
+]

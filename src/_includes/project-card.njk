@@ -1,0 +1,6 @@
+<li class="card">
+<a class="card-media" href="{{ project.page }}" tabindex="-1" aria-hidden="true">{% cardPhotos project.images %}</a>
+<h2><a href="{{ project.page }}">{{ project.title }}</a></h2>
+{% if project.meta %}<p class="meta">{{ project.meta }}</p>{% endif %}
+{% if project.summary %}<p>{{ project.summary }}</p>{% endif %}
+</li>
