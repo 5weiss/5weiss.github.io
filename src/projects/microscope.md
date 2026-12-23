@@ -4,18 +4,18 @@ title: Remote-Controlled Microscope
 
 {% photo "microscope/hero", "The whole setup: microscope, motors, Pi and Arduino" %}
 
-{% todo "Overview: what the microscope does and why remote labs need it (2–3 sentences)" %}
+This is a remote-controlled lab microscope: an AmScope microscope with motors on the stage and the focus knob, run from a web page. From a browser you can watch the live picture, move around the slide, focus by hand or with autofocus, and save full-resolution photos.
 
 ## At a glance
 
-- {% todo "Research group and advisor (URAP, Prof. Jazaeri)" %}
-- {% todo "Your role" %}
-- {% todo "Hardware: AmScope ME520, MU900 camera, Raspberry Pi 5, Arduino Nano, steppers" %}
-- {% todo "Software: Python, FastAPI, OpenCV, Arduino" %}
+- URAP research project with Prof. Amin Jazaeri, Aug 2026 – present
+- I designed the hardware, software, and interface, mostly from scratch.
+- **Hardware:** AmScope ME520 microscope, MU900 camera (3488 × 2616), Raspberry Pi 5, Arduino Nano, three stepper motors on A4988 drivers
+- **Software:** Python (FastAPI, OpenCV, NumPy) on the Pi, C++ firmware on the Nano, a plain HTML/JavaScript page; about 1,600 lines in total.
 
 ## The goal
 
-{% todo "The bigger research question: remote, scalable lab experiments, and where this fits" %}
+The main goal was to create a remote lab experiment for a fairly low budget.Other than the microscope, everything was done with cheap, off-the-shelf components, with fairly simple wiring and open-source programming. The Pi is the second largest expense (after the microscope), and it can be hooked up to several Nanos to control multiple microscopes. Additionally, 
 
 ## Hardware
 
@@ -24,18 +24,22 @@ title: Remote-Controlled Microscope
 {% photo "microscope/wiring", "The Arduino, stepper drivers and wiring" %}
 </div>
 
-- {% todo "How the motors attach to the microscope" %}
-- {% todo "Electronics: Nano, A4988 drivers, power" %}
-- {% todo "Safety: motors stop by themselves if the connection drops" %}
+- Three stepper motors: two move the stage left/right and forward/back, and one turns the focus knob. The motors attach with a custom 3D printed harness.
+- The Pi sends commands to the Arduino Nano over USB. The Nano runs three A4988 drivers off a 12 V supply at 1/16 microstepping (3,200 steps make one full turn).
+- The Nano firmware handles its own acceleration; the motors speed up and slow down smoothly and stop on target. Commands are short text lines: `X 400` moves 400 steps, `?` reports position.
+- **Fail-safe:** a "keep moving" command only lasts 300 ms unless the page keeps resending it. So, if anything dies the motors will stop by themselves.
+- Turning the motors off lets you turn the knobs by hand again.
 
 ## The web app
 
 {% photo "microscope/web-app", "Screenshot of the web app: live view beside the controls" %}
 
-- {% todo "Live view and the two viewing modes" %}
-- {% todo "Stage controls" %}
-- {% todo "Snapshots, gallery, picture settings" %}
-- {% todo "Remote access over Tailscale" %}
+- **Live view** next to the controls, in two modes: *Smooth* (872 × 654, up to 25 fps) or *Sharp* (1744 × 1308, up to 8 fps). The app interfaces with the camera directly through Amscope's SDK.
+- **Slow connections:** a *Light* video mode sends smaller pictures one at a time. This is helpful for slow connections, improving bitrate and minimizing dropped frames / stuttering.
+- **Stage controls:** arrow buttons or keyboard, fine to coarse step sizes, a stop-everything button (Space) and "set zero here".
+- **Pictures:** snapshots at the camera's full 3488 × 2616, a gallery to browse them at full size, and brightness, white balance and crosshair controls.
+- If the Arduino gets unplugged, the app keeps looking for it and reconnects by itself.
+- It can be used from other computers over Tailscale.
 
 ## Autofocus
 
@@ -44,7 +48,14 @@ title: Remote-Controlled Microscope
 {% photo "microscope/after-focus", "The same sample after autofocus" %}
 </div>
 
-{% todo "How autofocus works: sweep, score sharpness, narrow in, handle gear slack" %}
+Autofocus moves the focus motor through a range (±200, ±800 or ±3,200 steps, which is one full turn) and takes a picture at 9 points. It scores each picture's sharpness by how strong the edges are in the middle of the frame (the variance of the Laplacian), divided by brightness to remove changes in light. Then it searches again around the best point with steps 4× smaller, until they're at most 25 steps apart, and fits a parabola through the top three scores to land between them. This takes about 5-10 seconds on average.
+
+Features that I accounted for to increase reliability:
+
+- **Gear slack:** the focus gears have play, so the same step count lands in a slightly different place depending on direction. Every position is approached from below, after backing off 200 steps first, so the slack always cancels out.
+- **Shake:** it throws away the first two frames after each move, since they may have been taken while the stage was still settling, then averages the next two.
+- **Exposure is locked** during the search, so the camera's auto-exposure can't change the scores.
+- **Blank slide:** if nothing in range is clearly sharper than the rest, it goes back to where it started. If the sharpest point was at the edge of the range (meaning we are likely far from the focus point), it suggests a bigger range.
 
 ## Through the microscope
 
@@ -56,6 +67,6 @@ title: Remote-Controlled Microscope
 
 ## What's next
 
-- {% todo "Next step" %}
-- {% todo "Next step" %}
+- Switching the stage motors to TT motors.
+- Adding a login so the microscope can be used fully online, not only over Tailscale.
 - {% todo "What you've learned so far" %}

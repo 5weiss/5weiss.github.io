@@ -15,6 +15,7 @@ function escapeHtml(s) {
 module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/css");
   eleventyConfig.addPassthroughCopy("src/favicon.svg");
+  eleventyConfig.addPassthroughCopy("src/resume.pdf");
   eleventyConfig.addPassthroughCopy(IMAGE_DIR);
   eleventyConfig.addWatchTarget(IMAGE_DIR);
 

@@ -8,11 +8,14 @@ permalink: /classes/
 <h1>Classes</h1>
 
 <h2>UC Berkeley</h2>
-<ul>
-  {% for course in classes.berkeley %}
-  <li><strong>{{ course.code }}</strong>{% if course.title %} – {{ course.title }}{% endif %}</li>
+{% for term in classes.berkeley | reverse %}
+<p class="college">{{ term.semester }}</p>
+<ul class="course-list">
+  {% for course in term.courses %}
+  <li><b>{{ course.code }}</b>{% if course.title %} – {{ course.title }}{% endif %}</li>
   {% endfor %}
 </ul>
+{% endfor %}
 
 <h2>Concurrent Enrollment</h2>
 <p>Received three associate degrees while in high school: Math, Physics, and Liberal Arts</p>

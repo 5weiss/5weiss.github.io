@@ -110,6 +110,12 @@
     ]
   },
   {
+    "title": "Game of Life on an FPGA",
+    "url": "https://github.com/Shaun475/GameOfLife",
+    "meta": "With a friend · Fall 2026",
+    "summary": "Conway's Game of Life on a Tang Nano 9K FPGA, shown on a monitor over HDMI at 640×480. The FPGA generates the video signal itself, stores the grid (up to 640×480 cells) in its block RAM, and updates it 15 times a second between frames, so the picture never tears. My friend wrote most of the Verilog; I helped with the code, the wiring and testing."
+  },
+  {
     "title": "Concurrent Enrollment Handbook",
     "meta": "Concurrent Enrollment Program · Summer 2026",
     "summary": "A wiki template a school fills in to answer students' questions about taking college classes in high school: eleven starter articles, school details set once in a single file, and a design styled like school paperwork."

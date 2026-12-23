@@ -1,24 +1,46 @@
 {
   "berkeley": [
     {
-      "code": "ELENG 64",
-      "title": "Introduction to Circuits & Devices"
+      "semester": "Fall 2026",
+      "courses": [
+        {
+          "code": "ELENG 64",
+          "title": "Introduction to Circuits & Devices"
+        },
+        {
+          "code": "CS 70",
+          "title": "Discrete Mathematics and Probability Theory"
+        },
+        {
+          "code": "CS 61A",
+          "title": "The Structure and Interpretation of Computer Programs"
+        },
+        {
+          "code": "EDSTEM 82",
+          "title": "K-8 Teaching and Inquiry-Based Lesson Design in the Science and Mathematics Classroom"
+        }
+      ]
     },
     {
-      "code": "CS 70",
-      "title": "Discrete Mathematics and Probability Theory"
-    },
-    {
-      "code": "CS 61A",
-      "title": "The Structure and Interpretation of Computer Programs"
-    },
-    {
-      "code": "EDSTEM 82",
-      "title": "K-8 Teaching and Inquiry-Based Lesson Design in the Science and Mathematics Classroom"
-    },
-    {
-      "code": "HOPE",
-      "title": "Hands-On PCB Engineering"
+      "semester": "Spring 2027 (in progress)",
+      "courses": [
+        {
+        "code": "ELENG 151",
+        "title": "Microelectronic Devices and Circuits"
+        },
+        {
+          "code": "MATH H113",
+          "title": "Honors Introduction to Abstract Algebra"
+        },
+        {
+          "code": "ELENG 66",
+          "title": "Introduction to Signals, Dynamics, and Information"
+        },
+        {
+          "code": "CS 61B",
+          "title": "Data Structures"
+        }
+      ]
     }
   ],
   "concurrentEnrollment": [
