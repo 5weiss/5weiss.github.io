@@ -113,7 +113,7 @@
     "title": "Game of Life on an FPGA",
     "url": "https://github.com/Shaun475/GameOfLife",
     "meta": "With a friend · Fall 2026",
-    "summary": "Conway's Game of Life on a Tang Nano 9K FPGA, shown on a monitor over HDMI at 640×480. The FPGA generates the video signal itself, stores the grid (up to 640×480 cells) in its block RAM, and updates it 15 times a second between frames, so the picture never tears. My friend wrote most of the Verilog; I helped with the code, the wiring and testing."
+    "summary": "Conway's Game of Life on a Tang Nano 9K FPGA, shown on a monitor over HDMI at 640×480. The FPGA generates the video signal itself, stores the grid (up to 640×480 cells) in its block RAM, and updates it 15 times a second between frames, so the picture never tears. Built with a friend; I contributed to the Verilog, hardware wiring, and testing."
   },
   {
     "title": "Concurrent Enrollment Handbook",
@@ -145,14 +145,9 @@
     "summary": "Built a small web server in TypeScript to automatically fetch assignments and course details from the Canvas REST API to synchronize five Canvas accounts. Scraped details and collected them into one feed for ease of use."
   },
   {
-    "title": "This website",
-    "meta": "Fall 2026",
-    "summary": "Lightweight portfolio site built in 11ty"
-  },
-  {
-    "title": "Microcontrollers final project",
-    "meta": "Spring 2026",
-    "summary": "Final project for a microcontrollers class; made a "
+    "title": "Mighty Blad: Arcade Reaction Game",
+    "meta": "Microcontrollers final project · Spring 2026 · team of 3",
+    "summary": "A one-button game based on the arcade game Cyclone: a light bounces across five LEDs every 150 ms, and you win by stopping it on the middle one. Written in C++ for an Arduino, with the lights driven by a hardware timer interrupt set up directly through the chip's registers, and the buzzer moved to a second timer so the sound wouldn't throw off the lights."
   },
   {
     "title": "Stride sensor",

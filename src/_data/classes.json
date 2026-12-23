@@ -45,7 +45,7 @@
   ],
   "concurrentEnrollment": [
     {
-      "college": "Canada College",
+      "college": "Cañada College",
       "courses": [
         {
           "code": "CHEM 210",
@@ -123,7 +123,7 @@
       ]
     },
     {
-      "college": "DeAnza College",
+      "college": "De Anza College",
       "courses": [
         {
           "code": "CIS 022C",

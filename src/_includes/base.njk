@@ -34,10 +34,10 @@
   <header>
     <a href="/" class="name">{{ site.name }}</a>
     <nav>
-      <a href="/experience/">Experience</a>
-      <a href="/projects/">Projects</a>
-      <a href="/classes/">Classes</a>
-      <a href="/teaching/">Teaching</a>
+      {%- for name in ["Experience", "Projects", "Classes", "Teaching"] %}
+      {%- set href = "/" + (name | lower) + "/" %}
+      <a href="{{ href }}"{% if page.url == href %} aria-current="page"{% elif page.url and page.url.startsWith(href) %} aria-current="true"{% endif %}>{{ name }}</a>
+      {%- endfor %}
       <a href="/resume.pdf">Resume</a>
       <button type="button" class="theme-toggle" hidden></button>
     </nav>

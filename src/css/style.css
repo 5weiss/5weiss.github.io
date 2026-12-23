@@ -63,8 +63,10 @@ a {
 
 header {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: baseline;
+  gap: 0.5rem 1rem;
   margin-bottom: 2rem;
 }
 
@@ -74,8 +76,22 @@ header .name {
   color: inherit;
 }
 
-nav a {
-  margin-left: 1rem;
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1rem;
+}
+
+/* The section you're in */
+nav a[aria-current] {
+  color: inherit;
+  font-weight: 600;
+}
+
+/* Keep headings from sitting beside the floated headshot */
+main h2 {
+  clear: both;
 }
 
 .entries {
@@ -433,7 +449,6 @@ h2.section {
 /* Light/dark toggle in the header */
 
 .theme-toggle {
-  margin-left: 1rem;
   padding: 0 0.25rem;
   border: none;
   background: none;

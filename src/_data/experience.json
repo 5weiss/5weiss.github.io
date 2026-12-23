@@ -3,7 +3,7 @@
     "role": "Student Researcher",
     "org": "Prof. Amin Jazaeri (URAP)",
     "dates": "Aug 2026 – Present",
-    "description": "Designing custom circuitry for remote lab experiments. Currently working on a platform to remotely control microscopes; processes video, "
+    "description": "Designing custom circuitry for remote lab experiments. Currently working on a platform to remotely control microscopes, with live video, a motorized stage and autofocus."
   },
   {
     "role": "Math Tutor, TA for 52 Adjunct",
@@ -34,7 +34,7 @@
     "org": "FRC Robotics, Team 5940",
     "dates": "Aug 2023 – Jul 2026",
     "points": [
-      "Website manager and programmer (Aug 2023 – Jul 2025), where I ",
+      "Website manager and programmer (Aug 2023 – Jul 2025): led subteams building a PID-controlled swerve drive, and built the team website, increasing merch sales.",
       "Impact Team (Aug 2024 – Jul 2026): led 15+ STEM workshops a year at local libraries for younger kids, and set up a partnership with local charter schools to bring STEM workshops to ESL students."
     ]
   }

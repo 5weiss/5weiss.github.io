@@ -10,10 +10,9 @@ templateEngineOverride: njk,md
 I'm studying Electrical Engineering & Computer Sciences and Math with a teaching minor at UC Berkeley (class of 2030), where I'm a Regents' and Chancellor's Scholar as well as a Yardi Scholar. I'm passionate about hardware and embedded software, as well as teaching and STEM communication. 
 
 Right now:
-- URAP under Prof. Amin Jazaeri, creating remote, scalable lab experiments. 
+- URAP under Prof. Amin Jazaeri, creating remote, scalable lab experiments
 - Tutoring Math 51, 52, 54 at the SLC and TAing for the Math 52 review class
-- Research at GamesCrafters, a computational game theory research group.
-- Maintaining Proxhy, an open source Hypixel proxy
+- Research at GamesCrafters, a computational game theory research group
 
 Currently looking for hardware / embedded systems internships for Summer 2027.
 
@@ -27,10 +26,7 @@ Currently looking for hardware / embedded systems internships for Summer 2027.
 
 Quick facts:
 - About 10.5 bananas tall
-- Got Minecraft (real Java Edition) working on a school chromebook
+- Got Minecraft (real Java Edition) working on a school Chromebook
 - Proud owner of two separate yellow belts
 - I use arch btw
-
-
-[Experience →](/experience/) · [Projects →](/projects/) · [Classes →](/classes/) · [Teaching →](/teaching/)
 
