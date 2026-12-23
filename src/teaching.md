@@ -20,8 +20,7 @@ I love teaching! I've worked as a teacher in many capacities over the years, and
 ### CalTeach field placement
 
 - In Fall 2026, I was placed in a 6th grade math / science classroom for 1-2 hours each week as part of my CalTeach class. I learned a lot about teaching and especially communicating with kids (the hardest part of the job was definitely classroom management!). 
-- For my CalTeach final project, I made and taught a full lesson plan to teach conversion between fractions and percents (see it here!).
--
+- For my CalTeach final project, I made and taught a full lesson plan to teach conversion between fractions and percents (see the [lesson plan](/files/percentages-lesson-plan.pdf), [slides](/files/percentages-slides.pdf) and [worksheet](/files/percentages-worksheet.pdf)!).
 
 ## Before Berkeley
 

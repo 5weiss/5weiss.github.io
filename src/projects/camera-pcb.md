@@ -2,7 +2,7 @@
 title: "Digi-Keymera: Digital Camera PCB"
 ---
 
-{% photo "camera-pcb/hero", "The finished camera, ideally in someone's hand or on a desk" %}
+{% photo "camera-pcb/hero", "The finished camera in its green case, with the lens, knob and shutter button on the front" %}
 
 Digi-Keymera is a handheld digital camera on a circuit board our team designed from scratch for IEEE HOPE (Hands-On PCB Engineering) at Berkeley. It has an ESP32-S3, a 5 MP camera sensor, a 2" color screen and a microSD card. It shows a live preview, saves photos to the card, and can send them to a phone over its own Wi-Fi network.
 
@@ -15,9 +15,9 @@ Digi-Keymera is a handheld digital camera on a circuit board our team designed f
 
 ## Schematic
 
-{% photo "camera-pcb/schematic", "Screenshot of the top-level KiCad schematic" %}
+<a href="/images/camera-pcb/schematic.png">{% photo "camera-pcb/schematic", "KiCad schematic: power, ESP32-S3, flash driver, controls, camera, USB-C and display", "The final schematic, rearranged to fit (click for full size)" %}</a>
 
-The design is split into sheets: camera, display, SD card, power, and "sensors" (shutter button, brightness knob and flash).
+The design is split into blocks: power, the ESP32, the flash driver, controls (shutter button and brightness knob), camera, USB-C, and the display module, which also has the microSD slot.
 
 - **Power:** a battery boost converter (TPS61023) makes 5 V from the battery. A power mux (TPS2115A) switches to USB-C power automatically whenever it's plugged in. An LD1117 regulator then makes the 3.3 V everything runs on.
 - **Flash:** the Cree LED is driven by an AL8860 constant-current driver, so its brightness doesn't depend on the battery level.
@@ -39,16 +39,19 @@ The design is split into sheets: camera, display, SD card, power, and "sensors" 
 
 ## Fabrication and assembly
 
-<div class="photo-grid">
-{% photo "camera-pcb/bare-board", "The bare boards as they arrived" %}
-{% photo "camera-pcb/assembled", "The board after soldering" %}
+<div class="photo-grid portrait">
+{% photo "camera-pcb/bare-board", "The circuit board with only a few parts soldered on", "Partway through soldering" %}
+{% photo "camera-pcb/assembled", "The assembled board with the camera, ESP32, USB-C port, knob and buttons", "All soldered" %}
 </div>
 
 {% todo "Ordering, soldering, anything that went wrong" %}
 
 ## Bring-up and firmware
 
-{% photo "camera-pcb/live-view", "The screen showing live view" %}
+<div class="photo-grid portrait">
+{% photo "camera-pcb/live-view", "The camera's screen just after taking a photo of a poster", "Taking a photo of our HOPE poster" %}
+{% video "camera-pcb/demo", "The camera from the front, then live view, taking a photo, brightness, settings and photo review", "Live view, taking a photo, brightness, settings and review (27 seconds, no sound)" %}
+</div>
 
 - **One part at a time:** a separate test program for each part of the board, in order. USB and the buttons first, then the screen (27 fps), then the SD card (about 1.4 MB/s writing), then the camera, and only then the full camera app.
 - **The surprise:** the ESP32 module on the board turned out to have no PSRAM, the extra memory the design assumed. Frame buffers had to fit in the chip's own RAM, which limits photos to 1280 × 1024 and the preview to a single buffer.
@@ -59,8 +62,8 @@ The design is split into sheets: camera, display, SD card, power, and "sensors" 
 ## Photos taken with it
 
 <div class="photo-grid three">
-{% photo "camera-pcb/shot-1", "A photo taken with the camera" %}
-{% photo "camera-pcb/shot-2", "A photo taken with the camera" %}
+{% photo "camera-pcb/shot-1", "A selfie of three people in a lab, with two faces blurred" %}
+{% photo "camera-pcb/shot-2", "Project posters and a laptop at the HOPE showcase" %}
 {% photo "camera-pcb/shot-3", "A photo taken with the camera" %}
 </div>
 

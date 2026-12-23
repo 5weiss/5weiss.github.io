@@ -2,7 +2,7 @@
 title: Remote-Controlled Microscope
 ---
 
-{% photo "microscope/hero", "The whole setup: microscope, motors, Pi and Arduino" %}
+{% photo "microscope/hero", "The AmScope microscope on a lab bench" %}
 
 This is a remote-controlled lab microscope: an AmScope microscope with motors on the stage and the focus knob, run from a web page. From a browser you can watch the live picture, move around the slide, focus by hand or with autofocus, and save full-resolution photos.
 
@@ -20,8 +20,8 @@ The main goal was to create a remote lab experiment for a fairly low budget. Oth
 ## Hardware
 
 <div class="photo-grid">
-{% photo "microscope/motors", "Close-up of the motors on the stage and focus knobs" %}
-{% photo "microscope/wiring", "The Arduino, stepper drivers and wiring" %}
+{% photo "microscope/wiring", "An Arduino Nano and two stepper drivers on a breadboard", "The Arduino Nano with the first two motor drivers" %}
+{% photo "microscope/wiring-motors", "The breadboard with a third stepper driver and the motor cables connected", "With the third driver and the motors connected" %}
 </div>
 
 - Three stepper motors: two move the stage left/right and forward/back, and one turns the focus knob. The motors attach with a custom 3D printed harness.
@@ -43,10 +43,13 @@ The main goal was to create a remote lab experiment for a fairly low budget. Oth
 
 ## Autofocus
 
+{% comment %} Hidden until mid-January 2027: take these pictures, then delete the comment and endcomment lines.
+Also worth taking: the motors on the stage and focus knob.
 <div class="photo-grid">
 {% photo "microscope/before-focus", "A sample before autofocus (blurry)" %}
 {% photo "microscope/after-focus", "The same sample after autofocus" %}
 </div>
+{% endcomment %}
 
 Autofocus moves the focus motor through a range (±200, ±800 or ±3,200 steps, which is one full turn) and takes a picture at 9 points. It scores each picture's sharpness by how strong the edges are in the middle of the frame (the variance of the Laplacian), divided by brightness to remove changes in light. Then it searches again around the best point with steps 4× smaller, until they're at most 25 steps apart, and fits a parabola through the top three scores to land between them. This takes about 5-10 seconds on average.
 

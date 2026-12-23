@@ -16,6 +16,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/css");
   eleventyConfig.addPassthroughCopy("src/favicon.svg");
   eleventyConfig.addPassthroughCopy("src/resume.pdf");
+  eleventyConfig.addPassthroughCopy("src/files");
   eleventyConfig.addPassthroughCopy(IMAGE_DIR);
   eleventyConfig.addWatchTarget(IMAGE_DIR);
 
@@ -30,6 +31,14 @@ module.exports = function (eleventyConfig) {
         `<code>src/images/${escapeHtml(name)}.jpg</code></div>`;
     const cap = caption ? `<figcaption>${escapeHtml(caption)}</figcaption>` : "";
     return `<figure class="photo">${media}${cap}</figure>`;
+  });
+
+  // {% video "camera-pcb/demo", "What the video shows", "Optional caption" %}
+  // Plays src/images/camera-pcb/demo.mp4, with demo.jpg as the still shown before it starts.
+  eleventyConfig.addShortcode("video", function (name, description = "", caption = "") {
+    const cap = caption ? `<figcaption>${escapeHtml(caption)}</figcaption>` : "";
+    return `<figure class="photo"><video src="/images/${name}.mp4" poster="/images/${name}.jpg" ` +
+      `aria-label="${escapeHtml(description)}" controls muted playsinline preload="none"></video>${cap}</figure>`;
   });
 
   // {% cardPhotos project.images %}: the first one or two of these pictures that exist, for
