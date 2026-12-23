@@ -15,7 +15,7 @@ This is a remote-controlled lab microscope: an AmScope microscope with motors on
 
 ## The goal
 
-The main goal was to create a remote lab experiment for a fairly low budget.Other than the microscope, everything was done with cheap, off-the-shelf components, with fairly simple wiring and open-source programming. The Pi is the second largest expense (after the microscope), and it can be hooked up to several Nanos to control multiple microscopes. Additionally, 
+The main goal was to create a remote lab experiment for a fairly low budget. Other than the microscope, everything was done with cheap, off-the-shelf components, with fairly simple wiring and open-source programming. The Pi is the second largest expense (after the microscope), and it can be hooked up to several Nanos to control multiple microscopes. Additionally, 
 
 ## Hardware
 
