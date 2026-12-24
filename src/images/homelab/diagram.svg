@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="1600" height="840" font-family="system-ui, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" fill="#1f2328">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker>
+  </defs>
+  <rect width="800" height="420" fill="#f6f7f9"/>
+  <rect x="16" y="16" width="420" height="388" rx="10" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="32" y="42" font-size="16" fill="#57606a" text-anchor="start">aura (my laptop)</text>
+
+  <g stroke-width="2">
+    <rect x="96" y="62" width="260" height="58" rx="8" fill="#fff1d6" stroke="#bf8700"/>
+    <rect x="96" y="178" width="260" height="84" rx="8" fill="#fff" stroke="#0969da"/>
+    <rect x="96" y="322" width="260" height="60" rx="8" fill="#fff" stroke="#8c959f"/>
+    <rect x="604" y="92" width="180" height="110" rx="8" fill="#dff3e4" stroke="#2da44e"/>
+    <rect x="604" y="262" width="180" height="76" rx="8" fill="#fff" stroke="#8c959f"/>
+  </g>
+  <g font-weight="600" font-size="18">
+    <text x="226" y="87">Dashboard page</text>
+    <text x="226" y="211">Dashboard server</text>
+    <text x="226" y="348">Tailscale</text>
+    <text x="694" y="121">Linux machines</text>
+    <text x="694" y="294">iPhone</text>
+  </g>
+  <g font-size="14.5">
+    <text x="226" y="108">tables, charts, alerts</text>
+    <text x="226" y="233">Python standard library</text>
+    <text x="226" y="252">keeps an hour of history</text>
+    <text x="226" y="370">who's online, ping times</text>
+    <text x="694" y="146">agent.py on each one:</text>
+    <text x="694" y="166">CPU, memory, disk,</text>
+    <text x="694" y="186">network, temperature</text>
+    <text x="694" y="318">no agent</text>
+  </g>
+  <g stroke="#57606a" stroke-width="2" marker-end="url(#a)">
+    <line x1="226" y1="174" x2="226" y2="124"/>
+    <line x1="226" y1="318" x2="226" y2="266"/>
+    <line x1="600" y1="150" x2="360" y2="204"/>
+  </g>
+  <g stroke="#57606a" stroke-width="2" stroke-dasharray="3 4" marker-start="url(#a)" marker-end="url(#a)">
+    <line x1="360" y1="222" x2="600" y2="192"/>
+    <line x1="360" y1="240" x2="600" y2="298"/>
+  </g>
+  <g font-size="15" fill="#57606a">
+    <text x="518" y="142">usage as JSON</text>
+    <text x="520" y="318">files, over Taildrop</text>
+    <text x="240" y="288" text-anchor="start">status every 5 s,</text>
+    <text x="240" y="307" text-anchor="start">pings every 30 s</text>
+  </g>
+</svg>

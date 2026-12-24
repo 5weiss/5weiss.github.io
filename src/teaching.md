@@ -58,8 +58,7 @@ I love teaching! I've worked as a teacher in many capacities over the years, and
 
 ## Materials
 
-- {% todo "A worksheet, lesson plan or curriculum you'd be proud to share (link a PDF)" %}
-- {% todo "Another one" %}
+- **Converting fractions and percents** (6th grade, CalTeach): [lesson plan](/files/percentages-lesson-plan.pdf), [slides](/files/percentages-slides.pdf) and [worksheet](/files/percentages-worksheet.pdf)
 
 ## How I teach
 

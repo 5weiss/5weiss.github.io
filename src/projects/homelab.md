@@ -25,7 +25,7 @@ A live web dashboard for every device on my Tailscale network. It shows which ma
 
 ## How it works
 
-{% photo "homelab/diagram", "Diagram: the dashboard server polling Tailscale and the agent on each machine" %}
+{% photo "homelab/diagram", "Diagram: the dashboard server on aura gets device status and ping times from Tailscale and usage from the agent on each Linux machine, serves the dashboard page, and sends and receives files with the Linux machines and iPhone over Taildrop" %}
 
 - **The server** reads `tailscale status` every 5 seconds and pings each online device every 30, which gives its latency and whether traffic goes directly or through one of Tailscale's relay servers. It keeps an hour of history in memory and serves the page.
 - **The agent** is a 250-line Python script on each Linux machine that reports CPU, memory, disk, network, temperature and battery as JSON. It listens only on the machine's Tailscale address, so nothing outside my network can reach it, and its web endpoint is read-only.

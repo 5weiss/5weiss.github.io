@@ -43,7 +43,7 @@
     "title": "Bug: Solving a Board Game for GamesCrafters",
     "page": "/projects/bug/",
     "url": "https://nyc.cs.berkeley.edu/uni",
-    "linkText": "Play it on GamesmanUni",
+    "linkText": "GamesmanUni (Bug is still in review)",
     "code": [
       {
         "label": "solver (GamesmanPy)",
@@ -59,7 +59,7 @@
       }
     ],
     "meta": "GamesCrafters, UC Berkeley · Fall 2026 · team of 3",
-    "summary": "Added the hex-grid strategy game Bug to GamesmanUni, where it's solved completely and every move shows whether it wins or loses.",
+    "summary": "Built and completely solved the hex-grid strategy game Bug for GamesmanUni, where every move shows whether it wins or loses.",
     "images": [
       "bug/move-values",
       "bug/terminal"
@@ -67,7 +67,7 @@
     "points": [
       "Implemented the game in GamesmanPy with two teammates: a 19-cell hex board stored as bitmasks, using the board's rotations and reflections to cut down the positions the solver has to visit",
       "Wrote how positions are shown: a text-mode hex board for the terminal, and the position strings the web interface draws, including turns that are only partly done",
-      "Lined up the pieces on the board art, fixed position parsing and game replay, and shipped Regular and Misère variants to the live site"
+      "Lined up the pieces on the board art, fixed position parsing and game replay, and added Regular and Misère variants; the pull requests are in review"
     ]
   },
   {
