@@ -99,8 +99,7 @@
     "meta": "Open source · small team · 2023 – present",
     "summary": "An open-source Hypixel proxy that sits between your Minecraft client and the server, adding in-chat stat checks, auto-boop and live game broadcasting.",
     "images": [
-      "proxhy/hero",
-      "proxhy/feature-1"
+      "proxhy/hero"
     ],
     "points": [
       "Wrote the first in-chat stat check (/sc) for Bed Wars and SkyWars, with level-colored prestige stars and rank tags",

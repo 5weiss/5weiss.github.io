@@ -44,12 +44,13 @@ The design is split into blocks: power, the ESP32, the flash driver, controls (s
 {% photo "camera-pcb/assembled", "The assembled board with the camera, ESP32, USB-C port, knob and buttons", "All soldered" %}
 </div>
 
-One major hurdle we had to overcome was the flash LED. We had to get a high-powered one (~750 mA) in order to actually make a flash, but the LED that we chose was incredibly fragile. We ordered four of them, but each time the plastic on the LED kept melting on the soldering iron. For this reason, we left the LED out of the final project. We had to readjust a bit, since the potentiometer was initially meant to adjust the brightness of the LED. But it ended up being more useful, since we were able to use it for the settings menu!
+One major hurdle we had to overcome was the flash LED. We had to get a high-powered one (~670 mA) in order to actually make a flash, but the LED that we chose was incredibly fragile. We ordered four of them, but each time the plastic on the LED kept melting on the soldering iron. For this reason, we left the LED out of the final project. We had to readjust a bit, since the potentiometer was initially meant to adjust the brightness of the LED. But it ended up being more useful, since we were able to use it for the settings menu!
 
 ## Bring-up and firmware
 
-<div class="photo-grid portrait">
+<div class="photo-grid portrait three">
 {% photo "camera-pcb/live-view", "The camera's screen just after taking a photo of a poster", "Taking a photo of our HOPE poster" %}
+{% photo "camera-pcb/settings", "The camera's settings menu: photo size, self-timer, preview, grid, info bar, photo review and Wi-Fi share", "The settings menu" %}
 {% video "camera-pcb/demo", "The camera from the front, then live view, taking a photo, brightness, settings and photo review", "Live view, taking a photo, brightness, settings and review (27 seconds, no sound)" %}
 </div>
 

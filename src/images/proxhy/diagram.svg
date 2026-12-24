@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="1600" height="800" font-family="system-ui, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" fill="#1f2328">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker>
+  </defs>
+  <rect width="800" height="400" fill="#f6f7f9"/>
+  <rect x="16" y="16" width="536" height="262" rx="10" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="32" y="42" font-size="16" fill="#57606a" text-anchor="start">Your computer</text>
+
+  <g stroke-width="2">
+    <rect x="36" y="112" width="140" height="92" rx="8" fill="#dff3e4" stroke="#2da44e"/>
+    <rect x="272" y="60" width="260" height="198" rx="8" fill="#fff" stroke="#0969da"/>
+    <rect x="648" y="112" width="136" height="92" rx="8" fill="#fff1d6" stroke="#bf8700"/>
+    <rect x="272" y="324" width="260" height="60" rx="8" fill="#fff" stroke="#8c959f"/>
+  </g>
+  <g fill="#ddebfb">
+    <rect x="288" y="100" width="228" height="64" rx="6"/>
+    <rect x="288" y="176" width="228" height="64" rx="6"/>
+  </g>
+
+  <g font-weight="600" font-size="19">
+    <text x="106" y="153">Minecraft</text>
+    <text x="402" y="88">Proxhy</text>
+    <text x="716" y="153">Hypixel</text>
+  </g>
+  <g font-size="16">
+    <text x="106" y="178">1.8.9 client</text>
+    <text x="716" y="178">game server</text>
+  </g>
+  <g font-size="16" font-weight="600">
+    <text x="402" y="126">petty (Rust)</text>
+    <text x="402" y="202">Plugins (Python)</text>
+    <text x="402" y="350">Player stats</text>
+  </g>
+  <g font-size="14.5">
+    <text x="402" y="149">parse, encrypt, compress</text>
+    <text x="402" y="225">change, drop or add packets</text>
+    <text x="402" y="372">Hypixel API and Urchin (Coral) API</text>
+  </g>
+
+  <g stroke="#57606a" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)">
+    <line x1="180" y1="158" x2="268" y2="158"/>
+    <line x1="536" y1="158" x2="644" y2="158"/>
+  </g>
+  <line x1="402" y1="320" x2="402" y2="262" stroke="#57606a" stroke-width="2" marker-end="url(#a)"/>
+  <g font-size="15" fill="#57606a">
+    <text x="224" y="146">packets</text>
+    <text x="598" y="146">packets</text>
+  </g>
+</svg>

@@ -2,7 +2,10 @@
 title: "Proxhy: Hypixel Proxy"
 ---
 
-{% photo "proxhy/hero", "In-game screenshot with Proxhy running" %}
+<figure class="photo">
+<iframe src="https://www.youtube-nocookie.com/embed/U4nGkiYlFlE" title="Proxhy trailer: We spent 3 years building this for Hypixel" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figcaption>The Proxhy trailer, made by Dukky, another contributor</figcaption>
+</figure>
 
 {% todo "Overview: what Proxhy is, who it's for, and what it adds to the game (2–3 sentences)" %}
 
@@ -15,7 +18,7 @@ title: "Proxhy: Hypixel Proxy"
 
 ## How it works
 
-{% photo "proxhy/diagram", "Diagram: Minecraft client → Proxhy (on your computer) → Hypixel server" %}
+{% photo "proxhy/diagram", "Diagram: the Minecraft client sends packets to Proxhy on the same computer, where petty decodes them and plugins can change them, and Proxhy exchanges packets with the Hypixel server. Player stats come from the Hypixel and Urchin APIs." %}
 
 - Your Minecraft 1.8.9 client connects to Proxhy on your own computer instead of to Hypixel. Proxhy signs in with your Microsoft account and opens its own connection to the server, passing packets in both directions.
 - Packet parsing, encryption and compression are handled by petty, a networking library the team wrote in Rust with Python bindings.
@@ -24,10 +27,9 @@ title: "Proxhy: Hypixel Proxy"
 
 ## Features
 
-<div class="photo-grid">
-{% photo "proxhy/feature-1", "Screenshot: /sc showing a player's stats in chat" %}
-{% photo "proxhy/feature-2", "Screenshot of another feature" %}
-</div>
+{% photo "proxhy/stat-check", "Minecraft chat showing one player's Bed Wars stats, then their SkyWars stats, with colored levels and numbers", "Stat checks in chat: Bed Wars, then SkyWars" %}
+
+{% photo "proxhy/tab-list", "The Bed Wars player list with each player's level and final kill/death ratio beside their name", "The player list mid-game, with everyone's level and final kill/death ratio added (other players' names blurred)" %}
 
 - `/sc` (stat check): any player's Bed Wars or SkyWars stats in chat, color-coded by how good they are
 - Auto-boop: automatically boops friends and guild members on your list when they come online
