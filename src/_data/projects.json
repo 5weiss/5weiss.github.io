@@ -61,8 +61,8 @@
     "meta": "GamesCrafters, UC Berkeley · Fall 2026 · team of 3",
     "summary": "Added the hex-grid strategy game Bug to GamesmanUni, where it's solved completely and every move shows whether it wins or loses.",
     "images": [
-      "bug/hero",
-      "bug/move-values"
+      "bug/move-values",
+      "bug/terminal"
     ],
     "points": [
       "Implemented the game in GamesmanPy with two teammates: a 19-cell hex board stored as bitmasks, using the board's rotations and reflections to cut down the positions the solver has to visit",
@@ -76,8 +76,7 @@
     "meta": "Personal project · Fall 2026",
     "summary": "A live dashboard for every computer on my Tailscale network: status, latency, CPU, memory and disk use, and file sharing between devices, in plain Python.",
     "images": [
-      "homelab/hero",
-      "homelab/expanded-row"
+      "homelab/hero"
     ],
     "points": [
       "A server polls Tailscale for each device's status, connection type (direct or relayed) and latency, and serves the page",
@@ -116,19 +115,9 @@
     "summary": "Conway's Game of Life on a Tang Nano 9K FPGA, shown on a monitor over HDMI at 640×480. The FPGA generates the video signal itself, stores the grid (up to 640×480 cells) in its block RAM, and updates it 15 times a second between frames, so the picture never tears. Built with a friend; I contributed to the Verilog, hardware wiring, and testing."
   },
   {
-    "title": "Concurrent Enrollment Handbook",
-    "meta": "Concurrent Enrollment Program · Summer 2026",
-    "summary": "A wiki template a school fills in to answer students' questions about taking college classes in high school: eleven starter articles, school details set once in a single file, and a design styled like school paperwork."
-  },
-  {
     "title": "Ball Balancer",
     "meta": "Spring 2026",
     "summary": "Built and programmed a self-righting ball balancing machine, using a camera to automatically adjust three stepper motors using PID to keep a ball stable on a small platform."
-  },
-  {
-    "title": "Balatro RL model",
-    "meta": "Summer 2025",
-    "summary": "Trained a small reinforcement learning model to play Balatro hands (selecting cards, discarding, and looking at deck state to maximize score). Manu Jhawar took over the project and has made a truly remarkable RL model, achieving the highest full game win rate worldwide."
   },
   {
     "title": "FRC Robotics",
@@ -140,14 +129,24 @@
     ]
   },
   {
-    "title": "Canvas integration into Obsidian Notes",
-    "meta": "Spring 2024",
-    "summary": "Built a small web server in TypeScript to automatically fetch assignments and course details from the Canvas REST API to synchronize five Canvas accounts. Scraped details and collected them into one feed for ease of use."
-  },
-  {
     "title": "Mighty Blad: Arcade Reaction Game",
     "meta": "Microcontrollers final project · Spring 2026 · team of 3",
     "summary": "A one-button game based on the arcade game Cyclone: a light bounces across five LEDs every 150 ms, and you win by stopping it on the middle one. Written in C++ for an Arduino, with the lights driven by a hardware timer interrupt set up directly through the chip's registers, and the buzzer moved to a second timer so the sound wouldn't throw off the lights."
+  },
+  {
+    "title": "Balatro RL model",
+    "meta": "Summer 2025",
+    "summary": "Trained a small reinforcement learning model to play Balatro hands (selecting cards, discarding, and looking at deck state to maximize score). Manu Jhawar took over the project and has made a truly remarkable RL model, achieving the highest full game win rate worldwide."
+  },
+  {
+    "title": "Concurrent Enrollment Handbook",
+    "meta": "Concurrent Enrollment Program · Summer 2026",
+    "summary": "A wiki template a school fills in to answer students' questions about taking college classes in high school: eleven starter articles, school details set once in a single file, and a design styled like school paperwork."
+  },
+  {
+    "title": "Canvas integration into Obsidian Notes",
+    "meta": "Spring 2024",
+    "summary": "Built a small web server in TypeScript to automatically fetch assignments and course details from the Canvas REST API to synchronize five Canvas accounts. Scraped details and collected them into one feed for ease of use."
   },
   {
     "title": "Stride sensor",

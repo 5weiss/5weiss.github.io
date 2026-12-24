@@ -8,10 +8,10 @@ Digi-Keymera is a handheld digital camera on a circuit board our team designed f
 
 ## At a glance
 
-- **Team:** six students in IEEE HOPE, Fall 2026. I worked on footprints and the board layout, then brought the board up and wrote its firmware.
+- **Team:** five students in IEEE HOPE, Fall 2026. I worked on footprints and the board layout, then brought the board up and wrote its firmware.
 - **Tools:** KiCad, JLCPCB's manufacturing check, Arduino (ESP32 core), Python
-- **Timeline:** schematic and layout in Oct – Nov 2026 (final board Nov 5), bring-up and firmware in Dec 2026
-- **Main parts:** ESP32-S3-WROOM-1, OV5640 camera, 320 × 240 TFT with microSD slot, USB-C, battery connector, Cree flash LED
+- **Timeline:** schematic and layout in Oct – Nov 2026 (final board Nov 5), bring-up and firmware over about 3 days in Dec 2026
+- **Main parts:** ESP32-S3-WROOM-1, OV5640 camera, 320 × 240 TFT with microSD slot, USB-C, battery connector
 
 ## Schematic
 
@@ -20,10 +20,8 @@ Digi-Keymera is a handheld digital camera on a circuit board our team designed f
 The design is split into blocks: power, the ESP32, the flash driver, controls (shutter button and brightness knob), camera, USB-C, and the display module, which also has the microSD slot.
 
 - **Power:** a battery boost converter (TPS61023) makes 5 V from the battery. A power mux (TPS2115A) switches to USB-C power automatically whenever it's plugged in. An LD1117 regulator then makes the 3.3 V everything runs on.
-- **Flash:** the Cree LED is driven by an AL8860 constant-current driver, so its brightness doesn't depend on the battery level.
-- **Testing:** 19 test points on the board, including every power rail (USB 5 V, battery 5 V, regulated 5 V, 3.3 V), I²C and the control lines, so each part could be checked with a meter or scope.
-- **Custom parts:** several parts had no KiCad footprint, so we made our own, including the power chips, USB-C connector, display module and camera breakout.
-- {% todo "A design decision and why you made it" %}
+- **Flash:** the Cree LED was designed to be driven by an AL8860 constant-current driver, so its brightness doesn't depend on the battery level.
+- **Testing:** 19 test points on the board, including every power rail (USB 5 V, battery 5 V, regulated 5 V, 3.3 V), I²C and the control lines, so we can check each part with a meter.
 
 ## Layout
 
@@ -35,7 +33,9 @@ The design is split into blocks: power, the ESP32, the flash driver, controls (s
 - Two layers, about 91 × 104 mm, with the screen on the back like a real camera.
 - 20 mil traces for power and 10 mil for signals, copper pours for ground and the 5 V and 3.3 V rails, and stitching vias (110 vias in all).
 - A copper heat sink under the flash LED, which draws about 670 mA at full power.
-- **Caught by the checks:** the first camera footprint was wrong, which left about 9 connections missing, so we redid the layout. Other fixes included the ESP32's antenna hanging over the board edge, clearance errors, and a resistor moved to pass JLCPCB's manufacturing check. We also switched to a through-hole USB-C connector.
+- The first camera footprint was wrong, which left about 9 connections missing, so we redid the layout. Other fixes included the ESP32's antenna hanging over the board edge, clearance errors, and a resistor moved to pass JLCPCB's manufacturing check. We also switched to a through-hole USB-C connector.
+- Another issue from the layout was that the screen was on the same side as the camera. To make the camera more usable, we moved the screen to the back side of the PCB.
+- Several parts had no KiCad footprint, including the power chips, USB-C connector, display module and camera breakout. We made these parts in KiCad by ourselves, but that took a lot of work that could have been solved by choosing better parts.
 
 ## Fabrication and assembly
 
@@ -44,7 +44,7 @@ The design is split into blocks: power, the ESP32, the flash driver, controls (s
 {% photo "camera-pcb/assembled", "The assembled board with the camera, ESP32, USB-C port, knob and buttons", "All soldered" %}
 </div>
 
-{% todo "Ordering, soldering, anything that went wrong" %}
+One major hurdle we had to overcome was the flash LED. We had to get a high-powered one (~750 mA) in order to actually make a flash, but the LED that we chose was incredibly fragile. We ordered four of them, but each time the plastic on the LED kept melting on the soldering iron. For this reason, we left the LED out of the final project. We had to readjust a bit, since the potentiometer was initially meant to adjust the brightness of the LED. But it ended up being more useful, since we were able to use it for the settings menu!
 
 ## Bring-up and firmware
 
@@ -62,14 +62,18 @@ The design is split into blocks: power, the ESP32, the flash driver, controls (s
 ## Photos taken with it
 
 <div class="photo-grid three">
-{% photo "camera-pcb/shot-1", "A selfie of three people in a lab, with two faces blurred" %}
+{% photo "camera-pcb/shot-3", "A Berkeley street with the Campanile in the distance" %}
+{% photo "camera-pcb/shot-4", "A hand holding a HOPE sticker of a hedgehog with a circuit board" %}
+{% photo "camera-pcb/shot-5", "Round skylights and string lights above the hall at the HOPE showcase" %}
 {% photo "camera-pcb/shot-2", "Project posters and a laptop at the HOPE showcase" %}
-{% photo "camera-pcb/shot-3", "A photo taken with the camera" %}
+{% photo "camera-pcb/shot-6", "Sunset light on a campus building" %}
+{% photo "camera-pcb/shot-1", "A selfie of three people in a lab, with two faces blurred" %}
 </div>
 
 ## What I'd change
 
 - Use the ESP32 module with 8 MB of PSRAM (same footprint) for full 5 MP photos and a smoother preview.
-- Get the flash LED working; it isn't confirmed working on this board yet.
+- Find a flash LED that survives soldering.
 - Cut the shutter lag (about 1.2 s), most of which is spent switching the camera into photo mode.
-- {% todo "What you learned" %}
+- Adjust the footprint; as mentioned above, we initially put the camera on the same side as the display. To fix this, we just moved the display to the other side; but this meant it was taking up a lot of room. If I redesigned the board today, I would move the display up, to reduce the size of our board. 
+- We also had issues with the placement of some controls; the button and potentiometer should ideally face up or to the back side of the camera. Another issue was the on switch, which was too short; this meant we needed to have a big hole in the front of our case. In a future iteration, I'd move these to the top and pick different components.

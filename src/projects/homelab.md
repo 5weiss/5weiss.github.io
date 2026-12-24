@@ -2,14 +2,14 @@
 title: Homelab Dashboard
 ---
 
-{% photo "homelab/hero", "Screenshot of the full dashboard" %}
+{% photo "homelab/hero", "The dashboard: summary tiles above a table of devices with status, latency, CPU, memory and disk use", "The live dashboard. Addresses and the network name are hidden." %}
 
 A live web dashboard for every device on my Tailscale network. It shows which machines are online, whether each connection is direct or relayed and how fast it is, and how much CPU, memory and disk each Linux machine is using. It can also send files between devices. I wanted one page that tells me at a glance whether everything is up and whether anything is about to run out of room, without logging into each machine.
 
 ## At a glance
 
 - Python standard library only (no dependencies), Tailscale and systemd, with a single HTML page of hand-written JavaScript and SVG charts
-- Watches 7 devices: six Linux machines and an iPhone
+- Watches 9 devices: eight Linux machines and an iPhone
 - Built in December 2026; file sharing came five days later
 
 ## The homelab
@@ -34,10 +34,9 @@ A live web dashboard for every device on my Tailscale network. It shows which ma
 
 ## Features
 
-<div class="photo-grid">
-{% photo "homelab/expanded-row", "An expanded device row with its charts" %}
-{% photo "homelab/alert", "An alert at the top of the page" %}
-</div>
+{% photo "homelab/expanded-row", "The microscope's row expanded to show CPU, memory and network charts and system details", "The Raspberry Pi behind the microscope, expanded" %}
+
+{% photo "homelab/alert", "An alert at the top of the page saying aura's battery is low", "A real alert: my laptop running low on battery" %}
 
 - A sortable, searchable device table with latency sparklines, online/offline timelines and node-key expiry dates
 - Click a device to open hour-long CPU, memory and network charts, plus uptime, disks, temperature and battery
