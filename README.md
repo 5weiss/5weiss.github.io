@@ -14,7 +14,7 @@ npm run build    # outputs static files to _site/
 
 Edit files in `src`, never in `_site`: `_site` is the built site, and every rebuild (including the one `npm start` runs whenever you save) erases changes made there. VS Code opens `_site` read-only to help with this (`.vscode/settings.json`).
 
-- `src/_data/site.json`: your name, tagline, links, the description search results and link previews show, and `url` (fill in once the site has a domain, e.g. `"https://sweiss.dev"`, no trailing slash)
+- `src/_data/site.json`: your name, tagline, links, the description search results and link previews show, and `url` (`https://sweiss.dev`, no trailing slash)
 - `src/index.md`: the about-me page
 - `src/_data/projects.json`: the project list
 - `src/_data/education.json`, `experience.json`, `skills.json`: the three sections of the Experience page
@@ -59,10 +59,10 @@ Edit files in `src`, never in `_site`: `_site` is the built site, and every rebu
 
 ## Publishing
 
-The site is live at https://5weiss.github.io, from the GitHub repo `5weiss/5weiss.github.io`. Every push to `main` rebuilds and republishes it (`.github/workflows/deploy.yml`, about a minute). To publish your changes:
+The site is live at https://sweiss.dev, from the GitHub repo `5weiss/5weiss.github.io` (the old address, https://5weiss.github.io, redirects there). Every push to `main` rebuilds and republishes it (`.github/workflows/deploy.yml`, about a minute). To publish your changes:
 
     git add -A
     git commit -m "What you changed"
     git push
 
-(or use the Source Control panel in VS Code). Drafts (`draft: true`) are never published. Check a deploy at https://github.com/5weiss/5weiss.github.io/actions. When you get a domain, put it in `url` in `src/_data/site.json` and add it under the repo's Settings → Pages.
+(or use the Source Control panel in VS Code). Drafts (`draft: true`) are never published. Check a deploy at https://github.com/5weiss/5weiss.github.io/actions. The domain is set under the repo's Settings → Pages and in `url` in `src/_data/site.json`.
