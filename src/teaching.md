@@ -13,7 +13,7 @@ I love teaching! I've worked as a teacher in many capacities over the years, and
 
 - At the SLC, I typically tutor for Math 52 (Calc II), but I also tutor students in Math 51 (Calc I) and Math 54 (Linear Algebra). I've found the most success with, paradoxically, doing as little as possible; students learn the most when they're the ones doing the thinking. I try to give them that productive struggle, while giving them the concept help they need.
 - Every Thursday I TA for the Math 52 Adjunct class, which helps give students extra support and structure. I'll usually spend an hour or two going over the topic we're about to cover and working through all of the problems for the class. In class, I help get students working in groups and explain challenging concepts in simpler ways, in addition to helping with content delivery and review sessions.
-- {% unfinished %}My biggest takeaway so far has been that students really need{% endunfinished %}
+- My biggest takeaway so far has been that each student needs a different approach, and I've become a lot better at changing my tutoring style to best suit the needs of each student.
 
 ### CalTeach field placement
 
@@ -39,21 +39,35 @@ I love teaching! I've worked as a teacher in many capacities over the years, and
 
 ### Makerspace robotics classes, Redwood City Library
 
-- While working at the Redwood City Library makerspace, I helped teach LEGO Robotics, CAD, and 3d printing classes to students of all ages. This was my favorite part of the job; I normally helped just one person at a time, but here I was able to help dozens at once. {% unfinished %}I quickly learned, however, that teaching{% endunfinished %}
-- 
+- While working at the Redwood City Library makerspace, I helped teach LEGO Robotics, CAD, and 3d printing classes to students of all ages. This was my favorite part of the job; I normally helped just a few people at a time, but here I was able to help dozens at once. I quickly learned, however, that teaching multiple people required a lot more bandwidth than working with small groups; I had to juggle this on top of supervising the makerspace and other responsibilities.
+- I also created some curriculum for a summer Lego Robotics program; every two weeks, we had a session focusing on a different technology. I created a lesson focused around using robotic arms to manipulate objects, and taught it to a class of about 15 kids aged K-8.
 
 ### STEM workshops, FRC Team 5940
 
-- {% unfinished %}As part of my FRC team's impact subteam, I worked{% endunfinished %}
+- As part of my FRC team's impact subteam, I helped design curriculum and led 15+ STEM workshops at local libraries each year. These free workshops focused on teaching Snap Circuits, Scratch, and how to operate and repair mini robots. 
+- I also helped to establish a partnership with a local charter school which primarily served Spanish-speaking, ESL kids. We now have extra workshops there and tailor our program to best help their students.
+
+<div class="photo-grid portrait">
+{% photo "teaching/scratch-variables", "Workshop page explaining Scratch variables as backpacks that carry values", "Explaining variables with backpacks" %}
+{% photo "teaching/scratch-maze", "Workshop page asking students to build a maze game with arrow keys, a drawn maze and a score", "The maze game challenge" %}
+</div>
 
 ### Concurrent Enrollment Program
 
-- {% unfinished %}For three years in high school, I worked with my school's counseling office to help with{% endunfinished %}
+- For three years in high school, I worked with my school's counseling office to help students with registering for concurrent enrollment classes (community college classes taken while in high school). The system was really hard to navigate, so I helped create guides,  give presentations, and ran my own office hours to help students get the information they need. 
+- Over my time with the counseling office, I helped to bring up enrollment in college classes by about 40%. I also helped them expand their capacity and contributed to long-term knowledge about the system.
+
+<div class="photo-grid">
+{% photo "teaching/concurrent-what", "Slide explaining what concurrent enrollment is and how it compares with AP classes", "What concurrent enrollment is" %}
+{% photo "teaching/concurrent-advice", "Slide with eight tips for students taking community college classes, starting with: do everything early", "Advice for new students" %}
+</div>
 
 ## Materials
 
 - **Converting fractions and percents** (6th grade, CalTeach): [lesson plan](/files/percentages-lesson-plan.pdf), [slides](/files/percentages-slides.pdf) and [worksheet](/files/percentages-worksheet.pdf)
+- **Block coding with Scratch** (library workshops, made with FRC Team 5940's impact team): [student guide](/files/block-coding-guide.pdf)
+- **Intro to concurrent enrollment** (d.tech, 2024, made with a classmate): [slides](/files/concurrent-enrollment-slides.pdf)
 
 ## How I teach
 
-{% todo "A few sentences on your approach, or link to your post on math education" %}
+- My main teaching philosophy is that teaching should serve the student. A lot of education ends up treating the student as someone to be taught *to*, instead of *educated*; this is why we see classrooms focused on just memorizing facts and formulas. I always think of this (possibly apocryphal) quote by Einstein: "Education is not the learning of facts, but the training of minds to think". 
