@@ -12,6 +12,31 @@ function escapeHtml(s) {
     .replace(/"/g, "&quot;");
 }
 
+// `npm run build` makes the published site; `npm start` is for editing. Unfinished parts only
+// show while editing.
+const publishing = () => process.env.ELEVENTY_RUN_MODE === "build";
+const HIDDEN = "<!--unfinished-->";
+
+// Clears up after hidden notes and missing pictures: drops the bullet or paragraph a note was in,
+// then any list, photo grid or heading left with nothing under it.
+function removeUnfinished(html) {
+  html = html
+    .replace(/<li>(?:(?!<\/?li\b)[\s\S])*?<!--unfinished-->(?:(?!<\/?li\b)[\s\S])*?<\/li>/g, "")
+    .replace(/<p\b[^>]*>(?:(?!<\/?p\b)[\s\S])*?<!--unfinished-->(?:(?!<\/?p\b)[\s\S])*?<\/p>/g, "")
+    .replaceAll(HIDDEN, "")
+    .replace(/<li>\s*<\/li>|<p>\s*<\/p>/g, "")
+    .replace(/<ul>\s*<\/ul>/g, "")
+    .replace(/<div class="photo-grid[^"]*">\s*<\/div>/g, "");
+  let before;
+  do {
+    before = html;
+    html = html
+      .replace(/<h3>[^<]*<\/h3>\s*(?=<h[23]\b|<\/article>)/g, "")
+      .replace(/<h2>[^<]*<\/h2>\s*(?=<h2\b|<\/article>)/g, "");
+  } while (html !== before);
+  return html;
+}
+
 module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/css");
   eleventyConfig.addPassthroughCopy("src/favicon.svg");
@@ -25,6 +50,7 @@ module.exports = function (eleventyConfig) {
   // shows it; if not, shows a placeholder box saying what to put there and where.
   eleventyConfig.addShortcode("photo", function (name, description = "", caption = "") {
     const ext = IMAGE_TYPES.find((e) => fs.existsSync(path.join(IMAGE_DIR, name + e)));
+    if (!ext && publishing()) return "";
     const media = ext
       ? `<img src="/images/${name}${ext}" alt="${escapeHtml(description)}" loading="lazy">`
       : `<div class="photo-slot"><span>${escapeHtml(description)}</span>` +
@@ -50,6 +76,7 @@ module.exports = function (eleventyConfig) {
       if (ext) found.push(`/images/${name}${ext}`);
       if (found.length === 2) break;
     }
+    if (!found.length && publishing()) return "";
     if (!found.length) {
       const first = names[0] ? `<code>src/images/${escapeHtml(names[0])}.jpg</code>` : "";
       return `<div class="thumbs"><div class="photo-slot"><span>Add a photo</span>${first}</div></div>`;
@@ -74,7 +101,7 @@ module.exports = function (eleventyConfig) {
   // Pages with `draft: true` show up while you run `npm start`, but are left out of
   // `npm run build`, so they never reach the published site.
   eleventyConfig.addPreprocessor("drafts", "*", (data) => {
-    if (data.draft && process.env.ELEVENTY_RUN_MODE === "build") return false;
+    if (data.draft && publishing()) return false;
   });
 
   // {{ post.date | readableDate }} -> "December 20, 2026"
@@ -82,8 +109,21 @@ module.exports = function (eleventyConfig) {
     new Date(d).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })
   );
 
-  // {% todo "What goes here" %}: a highlighted note for text that still needs writing.
-  eleventyConfig.addShortcode("todo", (note) => `<span class="todo">${escapeHtml(note)}</span>`);
+  // {% todo "What goes here" %}: a highlighted note for text that still needs writing. Left out
+  // of the published site, along with the whole bullet or paragraph it's in.
+  eleventyConfig.addShortcode("todo", (note) =>
+    publishing() ? HIDDEN : `<span class="todo">${escapeHtml(note)}</span>`
+  );
+
+  // {% unfinished %}half a sentence{% endunfinished %}: highlighted while editing, left out of
+  // the published site. The rest of the bullet or paragraph stays.
+  eleventyConfig.addPairedShortcode("unfinished", (text) =>
+    publishing() ? "" : `<span class="todo unfinished">${text}</span>`
+  );
+
+  eleventyConfig.addTransform("removeUnfinished", function (content) {
+    return publishing() && (this.page.outputPath || "").endsWith(".html") ? removeUnfinished(content) : content;
+  });
 
   return {
     dir: {

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="1600" height="840" font-family="system-ui, 'Noto Sans', 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" fill="#1f2328">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker>
+  </defs>
+  <rect width="800" height="420" fill="#f6f7f9"/>
+  <rect x="196" y="16" width="588" height="388" rx="10" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="212" y="42" font-size="16" fill="#57606a" text-anchor="start">My Tailscale network</text>
+  <g stroke-width="2">
+    <rect x="16" y="64" width="126" height="72" rx="8" fill="#fff" stroke="#8c959f"/>
+    <rect x="228" y="64" width="190" height="72" rx="8" fill="#fff1d6" stroke="#bf8700"/>
+    <rect x="566" y="64" width="198" height="72" rx="8" fill="#dff3e4" stroke="#2da44e"/>
+    <rect x="228" y="196" width="190" height="72" rx="8" fill="#fff" stroke="#8c959f"/>
+    <rect x="566" y="196" width="198" height="72" rx="8" fill="#dff3e4" stroke="#2da44e"/>
+    <rect x="228" y="316" width="190" height="72" rx="8" fill="#fff" stroke="#0969da"/>
+    <rect x="566" y="316" width="198" height="72" rx="8" fill="#dff3e4" stroke="#2da44e"/>
+  </g>
+  <g font-weight="600" font-size="18">
+    <text x="79" y="95">Friends</text>
+    <text x="323" y="95">relay</text>
+    <text x="665" y="95">hp</text>
+    <text x="323" y="227">Phone and laptops</text>
+    <text x="665" y="227">thinkpad1</text>
+    <text x="323" y="347">aura</text>
+    <text x="665" y="347">thinkpad2</text>
+  </g>
+  <g font-size="14.5">
+    <text x="79" y="117">Minecraft</text>
+    <text x="323" y="117">cloud server</text>
+    <text x="665" y="117">Minecraft server</text>
+    <text x="323" y="249">browser, Share button</text>
+    <text x="665" y="249">shared drive</text>
+    <text x="323" y="369">dashboard for everything</text>
+    <text x="665" y="369">drive backups</text>
+  </g>
+  <g stroke="#57606a" stroke-width="2" marker-end="url(#a)">
+    <line x1="146" y1="100" x2="224" y2="100"/>
+    <line x1="422" y1="100" x2="562" y2="100"/>
+    <line x1="665" y1="140" x2="665" y2="192"/>
+    <line x1="665" y1="272" x2="665" y2="312"/>
+  </g>
+  <line x1="422" y1="232" x2="562" y2="232" stroke="#57606a" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+  <g font-size="15" fill="#57606a">
+    <text x="492" y="90">game port only</text>
+    <text x="492" y="222">files</text>
+    <text x="655" y="171" text-anchor="end">world, nightly</text>
+    <text x="655" y="297" text-anchor="end">drive, nightly</text>
+  </g>
+</svg>

@@ -11,23 +11,26 @@ I love teaching! I've worked as a teacher in many capacities over the years, and
 
 ### Math tutor and TA, Student Learning Center
 
-{% photo "teaching/slc", "A whiteboard from a tutoring session or review class" %}
-
-- At the SLC, I typically tutor for Math 52 (Calc II), but I also tutor students in Math 51 (Calc I) and Math 54 (Linear Algebra). I've found the most success with, paradoxically, doing as little as possible; students learn the most when they're the ones doing the thinking. I try to give them that productive struggle, while giving them the concent help they need.
-- Every Thursday I TA for the Math 52 Adjunct class, which helps give students extra support and structure. I'll usually spend an hour or two going over the topic we're about to cover and working through all of the problems for the class. In class, I help get students working in groups and explain challenging concepts in simpler ways, and  
-- My biggest takeaway so far has been that students 
+- At the SLC, I typically tutor for Math 52 (Calc II), but I also tutor students in Math 51 (Calc I) and Math 54 (Linear Algebra). I've found the most success with, paradoxically, doing as little as possible; students learn the most when they're the ones doing the thinking. I try to give them that productive struggle, while giving them the concept help they need.
+- Every Thursday I TA for the Math 52 Adjunct class, which helps give students extra support and structure. I'll usually spend an hour or two going over the topic we're about to cover and working through all of the problems for the class. In class, I help get students working in groups and explain challenging concepts in simpler ways, in addition to helping with content delivery and review sessions.
+- {% unfinished %}My biggest takeaway so far has been that students really need{% endunfinished %}
 
 ### CalTeach field placement
 
 - In Fall 2026, I was placed in a 6th grade math / science classroom for 1-2 hours each week as part of my CalTeach class. I learned a lot about teaching and especially communicating with kids (the hardest part of the job was definitely classroom management!). 
 - For my CalTeach final project, I made and taught a full lesson plan to teach conversion between fractions and percents (see the [lesson plan](/files/percentages-lesson-plan.pdf), [slides](/files/percentages-slides.pdf) and [worksheet](/files/percentages-worksheet.pdf)!).
 
+<div class="photo-grid">
+{% photo "teaching/lesson-slide", "Lesson slide: students convert 5/8, 2/3 and 5/4 to percentages, then discuss their answers in pairs", "A slide from the lesson" %}
+{% photo "teaching/lesson-worksheet", "The top of a practice worksheet on converting fractions to percentages", "Part of the worksheet" %}
+</div>
+
 ## Before Berkeley
 
 ### Math instructor, Mathnasium
 
 - Taught math during my senior year of high school (2025 – 2026), mostly in small groups.
-- {% todo "Ages and topics you taught, and what teaching a small group is like compared to one-on-one" %}
+- I taught kids that were between 4-16 years old, everything from basic counting to algebra and geometry. The biggest struggle that I had with small group tutoring has been building rapport with the kids and getting them to focus. Often, we would joke that we weren't math tutors, but instead kid wranglers. I really developed a newfound respect for kindergarten teachers after this.
 
 ### Calculus TA and math tutor, Design Tech High School
 
@@ -36,25 +39,16 @@ I love teaching! I've worked as a teacher in many capacities over the years, and
 
 ### Makerspace robotics classes, Redwood City Library
 
-{% photo "teaching/makerspace", "Students building robots in the makerspace" %}
-
-- While working at the Redwood City Library makerspace, I helped teach LEGO Robotics, CAD, and 3d printing classes to students of all ages. This was my favorite part of the job; I normally helped just one person at a time, but here I was able to help dozens at once. I quickly learned, however, that teaching 
-- {% todo "Writing the curriculum from scratch" %}
+- While working at the Redwood City Library makerspace, I helped teach LEGO Robotics, CAD, and 3d printing classes to students of all ages. This was my favorite part of the job; I normally helped just one person at a time, but here I was able to help dozens at once. {% unfinished %}I quickly learned, however, that teaching{% endunfinished %}
+- 
 
 ### STEM workshops, FRC Team 5940
 
-<div class="photo-grid">
-{% photo "teaching/workshop-1", "A library STEM workshop" %}
-{% photo "teaching/workshop-2", "A workshop with ESL students" %}
-</div>
-
-- As part of my FRC team's impact subteam, I worked 
-- 
+- {% unfinished %}As part of my FRC team's impact subteam, I worked{% endunfinished %}
 
 ### Concurrent Enrollment Program
 
-- {% todo "Helping students apply and plan schedules, and giving info sessions" %}
-- {% todo "Link to the Concurrent Enrollment Handbook on the Projects page" %}
+- {% unfinished %}For three years in high school, I worked with my school's counseling office to help with{% endunfinished %}
 
 ## Materials
 

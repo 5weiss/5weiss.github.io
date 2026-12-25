@@ -1,0 +1,18 @@
+---
+layout: base.njk
+title: Concurrent enrollment classes
+description: "Every college class Samantha Weiss took through concurrent enrollment in high school."
+permalink: /classes/concurrent-enrollment/
+---
+
+<p class="back"><a href="/classes/">← Classes</a></p>
+
+<h1>Concurrent enrollment classes</h1>
+{% for group in classes.concurrentEnrollment %}
+<p class="college">{{ group.topic }}</p>
+<ul class="course-list">
+  {% for course in group.courses %}
+  <li><b>{{ course.code }}</b> – {{ course.title }} <span class="at">· {{ course.college }}</span></li>
+  {% endfor %}
+</ul>
+{% endfor %}

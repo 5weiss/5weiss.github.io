@@ -17,13 +17,13 @@ permalink: /classes/
 </ul>
 {% endfor %}
 
+{#- The classes marked "relevant": true in classes.json. All of them are on concurrent-enrollment.njk. -#}
 <h2>Concurrent Enrollment</h2>
-<p>Received three associate degrees while in high school: Math, Physics, and Liberal Arts</p>
-{% for group in classes.concurrentEnrollment %}
-<p class="college">{{ group.college }}</p>
+<p>Received three associate degrees while in high school: Math, Physics, and Liberal Arts.</p>
 <ul class="course-list">
-  {% for course in group.courses %}
-  <li><span class="code">{{ course.code }}</span> – {{ course.title }}</li>
-  {% endfor %}
+  {% for group in classes.concurrentEnrollment %}{% for course in group.courses %}{% if course.relevant %}
+  <li><b>{{ course.code }}</b> – {{ course.title }} <span class="at">· {{ course.college }}</span></li>
+  {% endif %}{% endfor %}{% endfor %}
 </ul>
-{% endfor %}
+
+<p><a href="/classes/concurrent-enrollment/">All concurrent enrollment classes →</a></p>

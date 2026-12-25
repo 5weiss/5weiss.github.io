@@ -9,7 +9,7 @@
       }
     ],
     "meta": "Undergraduate research (URAP) with Prof. Amin Jazaeri · Fall 2026 – present",
-    "summary": "A lab microscope you can run from a browser: live video, motorized stage and focus, and autofocus, on a Raspberry Pi and an Arduino.",
+    "summary": "A remotely operated lab microscope, complete with live video, motorized stage control and focus, and autofocus, running on a Pi and an Arduino.",
     "images": [
       "microscope/hero",
       "microscope/sample-1",
@@ -26,7 +26,7 @@
     "title": "Digi-Keymera: Digital Camera PCB",
     "page": "/projects/camera-pcb/",
     "meta": "IEEE HOPE, UC Berkeley · Fall 2026 · team project",
-    "summary": "A handheld digital camera designed from scratch: ESP32-S3, 5 MP camera, screen and microSD on a custom two-layer board, plus the firmware to run it.",
+    "summary": "A handheld digital camera designed from scratch: ESP32-S3, 5 MP camera, screen and microSD on a custom board and firmware.",
     "images": [
       "camera-pcb/hero",
       "camera-pcb/assembled",
@@ -59,7 +59,7 @@
       }
     ],
     "meta": "GamesCrafters, UC Berkeley · Fall 2026 · team of 3",
-    "summary": "Built and completely solved the hex-grid strategy game Bug for GamesmanUni, where every move shows whether it wins or loses.",
+    "summary": "Built and strongly solved the hex-grid strategy game Bug for GamesCrafters.",
     "images": [
       "bug/move-values",
       "bug/terminal"
@@ -71,10 +71,10 @@
     ]
   },
   {
-    "title": "Homelab Dashboard",
+    "title": "Homelab",
     "page": "/projects/homelab/",
     "meta": "Personal project · Fall 2026",
-    "summary": "A live dashboard for every computer on my Tailscale network: status, latency, CPU, memory and disk use, and file sharing between devices, in plain Python.",
+    "summary": "Old laptops, a Raspberry Pi and a cloud server joined into one private network. Runs a shared drive, game servers, nightly backups and a live dashboard.",
     "images": [
       "homelab/hero"
     ],
@@ -97,7 +97,7 @@
       }
     ],
     "meta": "Open source · small team · 2023 – present",
-    "summary": "An open-source Hypixel proxy that sits between your Minecraft client and the server, adding in-chat stat checks, auto-boop and live game broadcasting.",
+    "summary": "An open-source Hypixel proxy that sits between your Minecraft client and the server, fetching additional API data, QOL features, and live game broadcasting.",
     "images": [
       "proxhy/hero"
     ],
@@ -119,37 +119,33 @@
     "summary": "Built and programmed a self-righting ball balancing machine, using a camera to automatically adjust three stepper motors using PID to keep a ball stable on a small platform."
   },
   {
-    "title": "FRC Robotics",
-    "meta": "Team 5940 · 2023 – 2026",
-    "summary": "Ranked 8th of 3,500+ teams worldwide; regional district winners and world division finalists.",
-    "points": [
-      "Led small teams building a swerve drive with PID-controlled motors and sensors",
-      "Built the team's website, which boosted merch sales"
-    ]
-  },
-  {
     "title": "Mighty Blad: Arcade Reaction Game",
     "meta": "Microcontrollers final project · Spring 2026 · team of 3",
-    "summary": "A one-button game based on the arcade game Cyclone: a light bounces across five LEDs every 150 ms, and you win by stopping it on the middle one. Written in C++ for an Arduino, with the lights driven by a hardware timer interrupt set up directly through the chip's registers, and the buzzer moved to a second timer so the sound wouldn't throw off the lights."
+    "summary": "A one-button game based on the arcade game Cyclone: a light bounces across five LEDs every 150 ms, and you win by stopping it on the middle one. Written in C++ for an Arduino, with the lights driven by a hardware timer interrupt set up directly through the chip's registers, and the buzzer moved to a second timer so the sound wouldn't throw off the lights.",
+    "archive": true
   },
   {
     "title": "Balatro RL model",
     "meta": "Summer 2025",
-    "summary": "Trained a small reinforcement learning model to play Balatro hands (selecting cards, discarding, and looking at deck state to maximize score). Manu Jhawar took over the project and has made a truly remarkable RL model, achieving the highest full game win rate worldwide."
+    "summary": "Trained a small reinforcement learning model to play Balatro hands: selecting cards, discarding, and using the deck state to maximize score. Manu Jhawar later took the project over.",
+    "archive": true
   },
   {
     "title": "Concurrent Enrollment Handbook",
     "meta": "Concurrent Enrollment Program · Summer 2026",
-    "summary": "A wiki template a school fills in to answer students' questions about taking college classes in high school: eleven starter articles, school details set once in a single file, and a design styled like school paperwork."
+    "summary": "A wiki template a school fills in to answer students' questions about taking college classes in high school: eleven starter articles, school details set once in a single file, and a design styled like school paperwork.",
+    "archive": true
   },
   {
     "title": "Canvas integration into Obsidian Notes",
     "meta": "Spring 2024",
-    "summary": "Built a small web server in TypeScript to automatically fetch assignments and course details from the Canvas REST API to synchronize five Canvas accounts. Scraped details and collected them into one feed for ease of use."
+    "summary": "Built a small web server in TypeScript to automatically fetch assignments and course details from the Canvas REST API to synchronize five Canvas accounts. Scraped details and collected them into one feed for ease of use.",
+    "archive": true
   },
   {
     "title": "Stride sensor",
     "meta": "Spring 2024",
-    "summary": "Arduino equipped with a gyroscope to automatically measure strides. Sent gyroscopic data to a computer to analyze and look for stride anomalies."
+    "summary": "Arduino equipped with a gyroscope to automatically measure strides. Sent gyroscopic data to a computer to analyze and look for stride anomalies.",
+    "archive": true
   }
 ]

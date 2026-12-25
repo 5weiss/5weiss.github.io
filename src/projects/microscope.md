@@ -1,21 +1,19 @@
 ---
 title: Remote-Controlled Microscope
+glance:
+  role: "Individual research project (URAP, with Prof. Amin Jazaeri): hardware, software and interface"
+  technologies: "Raspberry Pi, Arduino, Python, OpenCV, C++"
+  result: "Browser-controlled microscope with live video and autofocus"
+  timeline: "Aug 2026 – present"
 ---
 
 {% photo "microscope/hero", "The AmScope microscope on a lab bench" %}
 
 This is a remote-controlled lab microscope: an AmScope microscope with motors on the stage and the focus knob, run from a web page. From a browser you can watch the live picture, move around the slide, focus by hand or with autofocus, and save full-resolution photos.
 
-## At a glance
-
-- URAP research project with Prof. Amin Jazaeri, Aug 2026 – present
-- I designed the hardware, software, and interface, mostly from scratch.
-- **Hardware:** AmScope ME520 microscope, MU900 camera (3488 × 2616), Raspberry Pi 5, Arduino Nano, three stepper motors on A4988 drivers
-- **Software:** Python (FastAPI, OpenCV, NumPy) on the Pi, C++ firmware on the Nano, a plain HTML/JavaScript page; about 1,600 lines in total.
-
 ## The goal
 
-The main goal was to create a remote lab experiment for a fairly low budget. Other than the microscope, everything was done with cheap, off-the-shelf components, with fairly simple wiring and open-source programming. The Pi is the second largest expense (after the microscope), and it can be hooked up to several Nanos to control multiple microscopes. Additionally, 
+The main goal was to create a remote lab experiment for a fairly low budget. Other than the microscope, everything was done with cheap, off-the-shelf components, with fairly simple wiring and open-source programming. The Pi is the second largest expense (after the microscope), and it can be hooked up to several Nanos to control multiple microscopes. The 3d prints required are also fairly simple, and can be done in any printer.
 
 ## Hardware
 
@@ -24,6 +22,7 @@ The main goal was to create a remote lab experiment for a fairly low budget. Oth
 {% photo "microscope/wiring-motors", "The breadboard with a third stepper driver and the motor cables connected", "With the third driver and the motors connected" %}
 </div>
 
+- **Parts:** AmScope ME520 microscope, MU900 camera (3488 × 2616), Raspberry Pi 5, Arduino Nano, three stepper motors on A4988 drivers.
 - Three stepper motors: two move the stage left/right and forward/back, and one turns the focus knob. The motors attach with a custom 3D printed harness.
 - The Pi sends commands to the Arduino Nano over USB. The Nano runs three A4988 drivers off a 12 V supply at 1/16 microstepping (3,200 steps make one full turn).
 - The Nano firmware handles its own acceleration; the motors speed up and slow down smoothly and stop on target. Commands are short text lines: `X 400` moves 400 steps, `?` reports position.
@@ -34,6 +33,7 @@ The main goal was to create a remote lab experiment for a fairly low budget. Oth
 
 {% photo "microscope/web-app", "Screenshot of the web app: live view beside the controls" %}
 
+- **Code:** Python (FastAPI, OpenCV, NumPy) on the Pi, C++ firmware on the Nano and a plain HTML/JavaScript page, about 1,600 lines in total and mostly written from scratch.
 - **Live view** next to the controls, in two modes: *Smooth* (872 × 654, up to 25 fps) or *Sharp* (1744 × 1308, up to 8 fps). The app interfaces with the camera directly through Amscope's SDK.
 - **Slow connections:** a *Light* video mode sends smaller pictures one at a time. This is helpful for slow connections, improving bitrate and minimizing dropped frames / stuttering.
 - **Stage controls:** arrow buttons or keyboard, fine to coarse step sizes, a stop-everything button (Space) and "set zero here".
@@ -63,13 +63,15 @@ Features that I accounted for to increase reliability:
 ## Through the microscope
 
 <div class="photo-grid three">
-{% photo "microscope/sample-1", "A snapshot taken through the microscope" %}
-{% photo "microscope/sample-2", "A snapshot taken through the microscope" %}
-{% photo "microscope/sample-3", "A snapshot taken through the microscope" %}
+{% photo "microscope/sample-1", "Microscope snapshot of a rough blue-gray surface with a bright diagonal scratch" %}
+{% photo "microscope/sample-2", "Microscope snapshot of a rough orange surface crossed by thin dark scratches" %}
+{% photo "microscope/sample-3", "Microscope snapshot of a yellow surface with parallel, nearly vertical scratches" %}
 </div>
 
 ## What's next
 
 - Switching the stage motors to TT motors.
 - Adding a login so the microscope can be used fully online, not only over Tailscale.
-- {% todo "What you've learned so far" %}
+- Polishing the motor software; smoother  movement, an approximate position on the sample, and some other QOL improvements
+
+## What I learned

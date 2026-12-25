@@ -17,22 +17,17 @@ permalink: /projects/
 <h2 class="section">More projects</h2>
 
 <ul class="entries compact">
-  {% for project in projects %}{% if not project.page %}
-  <li>
-    <h3>{% if project.url %}<a href="{{ project.url }}">{{ project.title }}</a>{% else %}{{ project.title }}{% endif %}{% if project.meta %} <span class="meta">· {{ project.meta }}</span>{% endif %}</h3>
-    {% if project.summary %}<p>{{ project.summary }}</p>{% endif %}
-    {% if project.points %}
-    <ul>
-      {% for point in project.points %}
-      <li>{{ point }}</li>
-      {% endfor %}
-    </ul>
-    {% endif %}
-    {% for group in project.groups %}
-    <p class="topics"><strong>{{ group.name }}:</strong>
-      {% for item in group.items %}<span title="{{ item.description }}">{{ item.title }}</span>{% if not loop.last %} · {% endif %}{% endfor %}
-    </p>
-    {% endfor %}
-  </li>
+  {% for project in projects %}{% if not project.page and not project.archive %}
+  {% include "project-entry.njk" %}
   {% endif %}{% endfor %}
 </ul>
+
+{#- Projects marked "archive": true in projects.json. -#}
+<details class="fold">
+  <summary>Older and smaller projects</summary>
+  <ul class="entries compact">
+    {% for project in projects %}{% if project.archive %}
+    {% include "project-entry.njk" %}
+    {% endif %}{% endfor %}
+  </ul>
+</details>

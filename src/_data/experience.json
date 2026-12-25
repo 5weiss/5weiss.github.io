@@ -6,6 +6,12 @@
     "description": "Designing custom circuitry for remote lab experiments. Currently working on a platform to remotely control microscopes, with live video, a motorized stage and autofocus."
   },
   {
+    "role": "Student Researcher",
+    "org": "GamesCrafters, UC Berkeley",
+    "dates": "Sep 2026 – Present",
+    "description": "Computational game theory research group. On a team of three, built and completely solved the board game Bug (77 million positions) and prepared it for the group's public game site; the pull requests are in review."
+  },
+  {
     "role": "Math Tutor, TA for 52 Adjunct",
     "org": "Student Learning Center, UC Berkeley",
     "dates": "Aug 2026 – Present",
@@ -36,6 +42,7 @@
     "points": [
       "Website manager and programmer (Aug 2023 – Jul 2025): led subteams building a PID-controlled swerve drive, and built the team website, increasing merch sales.",
       "Impact Team (Aug 2024 – Jul 2026): led 15+ STEM workshops a year at local libraries for younger kids, and set up a partnership with local charter schools to bring STEM workshops to ESL students."
-    ]
+    ],
+    "description": "Team results: 8th of 3,500+ teams worldwide, regional district winners, and world division finalists. My part:"
   }
 ]

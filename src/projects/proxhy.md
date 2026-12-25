@@ -1,5 +1,10 @@
 ---
 title: "Proxhy: Hypixel Proxy"
+glance:
+  role: "Co-creator, worked with a small team of friends"
+  technologies: "Python (asyncio), Rust"
+  result: "Open-source desktop app that shows live player stats inside Minecraft"
+  timeline: "Aug 2023 – present"
 ---
 
 <figure class="photo">
@@ -7,22 +12,18 @@ title: "Proxhy: Hypixel Proxy"
 <figcaption>The Proxhy trailer, made by Dukky, another contributor</figcaption>
 </figure>
 
-{% todo "Overview: what Proxhy is, who it's for, and what it adds to the game (2–3 sentences)" %}
+An open-source Hypixel proxy that sits between your Minecraft client and the server, fetching additional API data, QOL features, and live game broadcasting.
 
-## At a glance
-
-- Small team of friends; I've worked on it since its first week, in August 2023 {% todo "Your role in a few words" %}
-- Python (asyncio) for the proxy and its features, Rust for the packet-handling library, MIT licensed
-- About 25,000 lines of Python and 3,000 of Rust, shipped as a desktop app with its own launcher
-- {% todo "Users / downloads, if you know them" %}
+During the summer of 2023, me and a friend saw a proxy for one of our favorite Minecraft servers. We realized that a simplistic version wouldn't be so hard to implement, and so we started creating one. The project has evolved a ton over the years, from just a simple proxy displaying some additional data to a full-fledged application with live game broadcasting, integration with several APIs (for stat checking, cheater detection, and data logging), and hundreds of additional QOL commands.
 
 ## How it works
 
 {% photo "proxhy/diagram", "Diagram: the Minecraft client sends packets to Proxhy on the same computer, where petty decodes them and plugins can change them, and Proxhy exchanges packets with the Hypixel server. Player stats come from the Hypixel and Urchin APIs." %}
 
-- Your Minecraft 1.8.9 client connects to Proxhy on your own computer instead of to Hypixel. Proxhy signs in with your Microsoft account and opens its own connection to the server, passing packets in both directions.
+- Python (asyncio) runs the proxy and its features, and Rust handles the packets.
+- Your Minecraft 1.8.9 client connects to Proxhy on your own computer instead of to Hypixel. Proxhy signs in with your Microsoft account and opens its own connection to the server, allowing it to pass and modify packets in both directions.
 - Packet parsing, encryption and compression are handled by petty, a networking library the team wrote in Rust with Python bindings.
-- Each feature is a plugin that subscribes to events, like a regular expression matched against incoming chat lines. A plugin can change, drop or inject packets.
+- Each feature is a plugin that subscribes to events, like a regular expression matched against incoming chat lines. A plugin could change, drop or inject packets, or fetch additional data from other sources.
 - Player stats come from the Hypixel API and the Urchin (Coral) API, and are cached between lookups.
 
 ## Features
@@ -32,19 +33,18 @@ title: "Proxhy: Hypixel Proxy"
 {% photo "proxhy/tab-list", "The Bed Wars player list with each player's level and final kill/death ratio beside their name", "The player list mid-game, with everyone's level and final kill/death ratio added (other players' names blurred)" %}
 
 - `/sc` (stat check): any player's Bed Wars or SkyWars stats in chat, color-coded by how good they are
-- Auto-boop: automatically boops friends and guild members on your list when they come online
 - Live broadcasting: friends can watch your game live, connected peer-to-peer without sharing IP addresses
 - Bed Wars quality-of-life features, like height-limit warnings and `/rq` to requeue your last game
+- Cheater detection: players tagged as cheaters in community databases are flagged and displayed to players
 
 ## My part
 
-- Wrote the first version of `/sc`: Bed Wars and SkyWars stats with prestige stars colored by level, each player's chosen SkyWars prestige icon (40+ of them), and rank tags, including special ranks like YouTube and Game Master
-- Added auto-boop and a toggle to hide lobby join messages, in the project's first week
-- {% todo "Features you wrote together with your friend (committed from his computer)" %}
-- {% todo "Testing: what you tested, how you found and reported bugs, before releases?" %}
-- {% todo "Any other non-code work: design, docs, helping users, ..." %}
+- Wrote the first version of `/sc`: Bed Wars and SkyWars stats with prestige stars colored by level, each player's chosen SkyWars prestige icon (40+ of them), and rank tags, including special ranks like YouTube and Game Master.
+- Added some of the first QOL features: a toggle to hide lobby join messages and automatic messaging, in the project's first week.
+- Co-authored features like async functioning, additional API calls, and visual cues.
+- Most testing was through playing the game; we tried out features in real time and in real games. However, testing broadcasting was much harder since it's very easy to get packet drift; testing for that took weeks.
 
 ## What I learned
 
-- {% todo "Something you learned" %}
-- {% todo "Something you'd do differently" %}
+- This was my first time making a complete application, and so it was a big learning experience to focus on clean, complete code, and creating features beyond what was just needed in the moment.
+- One huge issue we saw in the beginning was stalling while waiting for API results to come back; in order to fix that, we rewrote the whole codebase in asyncio. This would have been good to have thought of beforehand, so that we didn't have to make such a major rewrite.

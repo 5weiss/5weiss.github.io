@@ -8,7 +8,13 @@ layout: base.njk
 
 <article class="project-page">
   <h1>{{ title }}</h1>
-  {% if info.meta %}<p class="meta">{{ info.meta }}</p>{% endif %}
+  {#- The summary under the title comes from "glance" at the top of each page's file. -#}
+  {% if glance %}<dl class="skills glance">
+    <dt>Role</dt><dd>{{ glance.role }}</dd>
+    <dt>Technologies</dt><dd>{{ glance.technologies }}</dd>
+    <dt>Main result</dt><dd>{{ glance.result }}</dd>
+    <dt>Timeline</dt><dd>{{ glance.timeline }}</dd>
+  </dl>{% elif info.meta %}<p class="meta">{{ info.meta }}</p>{% endif %}
   {% if info.url or info.code %}<p class="links">
     {%- if info.url %}<a href="{{ info.url }}">{{ info.linkText or "Visit" }} →</a>{% endif %}
     {%- if info.url and info.code %}<br>{% endif %}

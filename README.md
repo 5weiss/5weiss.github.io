@@ -18,7 +18,7 @@ Edit files in `src`, never in `_site`: `_site` is the built site, and every rebu
 - `src/index.md`: the about-me page
 - `src/_data/projects.json`: the project list
 - `src/_data/education.json`, `experience.json`, `skills.json`: the three sections of the Experience page
-- `src/_data/classes.json`: the Classes page
+- `src/_data/classes.json`: the Classes page (concurrent enrollment classes with `"relevant": true` show there; all of them are on `/classes/concurrent-enrollment/`)
 - `src/css/style.css`: styles
 - `src/_includes/base.njk`: shared layout (header, nav, footer)
 - `src/teaching.md`: the Teaching page
@@ -27,13 +27,16 @@ Edit files in `src`, never in `_site`: `_site` is the built site, and every rebu
 
 ## Project pages
 
-- `{% todo "..." %}` marks text still to write; it shows as a yellow TODO.
+- `{% todo "..." %}` marks text still to write. It shows as a yellow TODO while `npm start` is
+  running; the published site leaves out the whole bullet or paragraph it's in.
+- `{% unfinished %}half a sentence{% endunfinished %}` does the same for just those words.
+- Missing photos are also left out of the published site, and so are headings with nothing under them.
 - `{% photo "camera-pcb/board-front", "What it shows", "Optional caption" %}` shows a dashed
   placeholder until you add `src/images/camera-pcb/board-front.jpg` (or `.png`, `.webp`, ...),
   then shows the picture. The placeholder prints the exact file name it is looking for.
 - On the Projects list, a project with a `page` gets a card showing the first one or two of
   its `images` (in `projects.json`) that exist. Projects without a page go under "More
-  projects", where their `points` are shown. The first two cards also appear on the About page.
+  projects", where their `points` are shown, or in the folded list if they have `"archive": true`. The first two cards also appear on the About page.
 - Wrap photos in `<div class="photo-grid">` (or `photo-grid three`) to put them side by side.
 
 ## Writing

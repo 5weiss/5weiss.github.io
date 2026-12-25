@@ -3,18 +3,15 @@ layout: base.njk
 templateEngineOverride: njk,md
 ---
 
-<div class="headshot">{% photo "headshot", "Headshot (square crop works best)" %}</div>
+<div class="headshot">{% photo "headshot", "Portrait of Samantha Weiss" %}</div>
 
 # Hi, I'm Samantha!
 
-I'm studying Electrical Engineering & Computer Sciences and Math with a teaching minor at UC Berkeley (class of 2030), where I'm a Regents' and Chancellor's Scholar as well as a Yardi Scholar. I'm passionate about hardware and embedded software, as well as teaching and STEM communication. 
+<p class="pitch">I design circuit boards, write firmware for them, and build software around them.</p>
 
-Right now:
-- URAP under Prof. Amin Jazaeri, creating remote, scalable lab experiments
-- Tutoring Math 51, 52, 54 at the SLC and TAing for the Math 52 review class
-- Research at GamesCrafters, a computational game theory research group
+I'm studying Electrical Engineering & Computer Sciences and Math with a teaching minor at UC Berkeley (class of 2030), where I'm a Regents' and Chancellor's Scholar as well as a Yardi Scholar. I'm also passionate about teaching and STEM communication.
 
-Currently looking for hardware / embedded systems internships for Summer 2027.
+**Currently looking for hardware / embedded systems internships for Summer 2027.** Here's [my resume](/resume.pdf), or [email me](mailto:{{ site.email }}).
 
 ## Recent projects
 
@@ -24,9 +21,15 @@ Currently looking for hardware / embedded systems internships for Summer 2027.
 
 <p class="more"><a href="/projects/">All projects →</a></p>
 
-Quick facts:
-- About 10.5 bananas tall
+## Right now
+
+- URAP under Prof. Amin Jazaeri, creating remote, scalable lab experiments
+- Tutoring Math 51, 52, 54 at the SLC and TAing for the Math 52 review class
+- Research at GamesCrafters, a computational game theory research group
+
+## Quick facts
+
 - Got Minecraft (real Java Edition) working on a school Chromebook
 - Proud owner of two separate yellow belts
+- About 10.5 bananas tall
 - I use arch btw
-

@@ -25,8 +25,8 @@
       "semester": "Spring 2027 (upcoming)",
       "courses": [
         {
-        "code": "ELENG 105",
-        "title": "Microelectronic Devices and Circuits"
+          "code": "ELENG 105",
+          "title": "Microelectronic Devices and Circuits"
         },
         {
           "code": "MATH H113",
@@ -45,198 +45,223 @@
   ],
   "concurrentEnrollment": [
     {
-      "college": "Cañada College",
+      "topic": "CS / EE",
       "courses": [
-        {
-          "code": "CHEM 210",
-          "title": "General Chemistry I"
-        },
         {
           "code": "CIS 118",
-          "title": "Intro to Computer Science"
-        },
-        {
-          "code": "CIS 250",
-          "title": "Intro to Object-Oriented Programming: C++"
-        },
-        {
-          "code": "ENGR 230",
-          "title": "Statics"
-        },
-        {
-          "code": "ENGR 260",
-          "title": "Circuits and Devices"
-        },
-        {
-          "code": "LIBR 100",
-          "title": "Intro to Information Research (Honors)"
-        },
-        {
-          "code": "MATH 225",
-          "title": "Path to Calculus"
-        }
-      ]
-    },
-    {
-      "college": "College of San Mateo",
-      "courses": [
-        {
-          "code": "BIOL 110",
-          "title": "Principles of Biology"
+          "title": "Intro to Computer Science",
+          "college": "Cañada College"
         },
         {
           "code": "CIS 117",
-          "title": "Python Programming"
+          "title": "Python Programming",
+          "college": "College of San Mateo"
         },
         {
-          "code": "CIS 121",
-          "title": "UNIX/Linux"
-        },
-        {
-          "code": "CIS 151",
-          "title": "Computer Networking"
-        },
-        {
-          "code": "CIS 400",
-          "title": "Probability for Computing"
+          "code": "CIS 250",
+          "title": "Intro to Object-Oriented Programming: C++",
+          "college": "Cañada College",
+          "relevant": true
         },
         {
           "code": "CIS 501",
-          "title": "Data Structures: Python"
+          "title": "Data Structures: Python",
+          "college": "College of San Mateo"
         },
-        {
-          "code": "ENGL 110",
-          "title": "Composition, Literature & Critical Thinking"
-        },
-        {
-          "code": "PHYS 250",
-          "title": "Physics with Calculus I"
-        },
-        {
-          "code": "PHYS 260",
-          "title": "Physics with Calculus II"
-        },
-        {
-          "code": "PLSC 210",
-          "title": "American Politics"
-        }
-      ]
-    },
-    {
-      "college": "De Anza College",
-      "courses": [
         {
           "code": "CIS 022C",
-          "title": "Data Abstraction & Structures"
+          "title": "Data Abstraction & Structures",
+          "college": "De Anza College",
+          "relevant": true
         },
         {
           "code": "CIS D21JA",
-          "title": "Intro to x86 Assembly Language"
-        },
-        {
-          "code": "ITAL 001",
-          "title": "Elementary Italian I"
-        },
-        {
-          "code": "ITAL 002",
-          "title": "Elementary Italian II"
-        },
-        {
-          "code": "ITAL 003",
-          "title": "Elementary Italian III"
-        },
-        {
-          "code": "MATH 023",
-          "title": "Engineering Statistics"
-        }
-      ]
-    },
-    {
-      "college": "Foothill College",
-      "courses": [
-        {
-          "code": "CS 053C",
-          "title": "Ethical Hacking"
-        }
-      ]
-    },
-    {
-      "college": "Laney College",
-      "courses": [
-        {
-          "code": "MATH 100",
-          "title": "Mathematics for AI"
-        }
-      ]
-    },
-    {
-      "college": "Merritt College",
-      "courses": [
-        {
-          "code": "MATH 3A",
-          "title": "Calculus I"
-        }
-      ]
-    },
-    {
-      "college": "Skyline College",
-      "courses": [
-        {
-          "code": "ART 102",
-          "title": "History of Art II"
+          "title": "Intro to x86 Assembly Language",
+          "college": "De Anza College",
+          "relevant": true
         },
         {
           "code": "CIS 257",
-          "title": "Intro to Microcontrollers with C/C++"
+          "title": "Intro to Microcontrollers with C/C++",
+          "college": "Skyline College",
+          "relevant": true
         },
         {
-          "code": "ECON 100",
-          "title": "Principles of Macroeconomics"
+          "code": "ENGR 260",
+          "title": "Circuits and Devices",
+          "college": "Cañada College"
         },
         {
-          "code": "ETHN 109",
-          "title": "Borders and Crossings"
+          "code": "CIS 151",
+          "title": "Computer Networking",
+          "college": "College of San Mateo"
         },
         {
-          "code": "HIST 201",
-          "title": "United States History I"
+          "code": "CIS 121",
+          "title": "UNIX/Linux",
+          "college": "College of San Mateo"
         },
         {
-          "code": "HIST 202",
-          "title": "United States History II"
-        },
-        {
-          "code": "PHIL 240",
-          "title": "Introduction to Ethics"
-        },
-        {
-          "code": "PHYS 270",
-          "title": "Physics with Calculus III"
+          "code": "CS 053C",
+          "title": "Ethical Hacking",
+          "college": "Foothill College"
         }
       ]
     },
     {
-      "college": "West Valley College",
+      "topic": "Math",
       "courses": [
         {
-          "code": "COMM 004",
-          "title": "Small Group Discussion"
+          "code": "MATH 225",
+          "title": "Path to Calculus",
+          "college": "Cañada College"
         },
         {
-          "code": "ENGL 001A",
-          "title": "English Composition"
+          "code": "MATH 3A",
+          "title": "Calculus I",
+          "college": "Merritt College"
         },
         {
           "code": "MATH 004A",
-          "title": "Intermediate Calculus"
+          "title": "Intermediate Calculus",
+          "college": "West Valley College"
         },
         {
           "code": "MATH 004B",
-          "title": "Differential Equations"
+          "title": "Differential Equations",
+          "college": "West Valley College",
+          "relevant": true
         },
         {
           "code": "MATH 004C",
-          "title": "Linear Algebra"
+          "title": "Linear Algebra",
+          "college": "West Valley College",
+          "relevant": true
+        },
+        {
+          "code": "MATH 023",
+          "title": "Engineering Statistics",
+          "college": "De Anza College"
+        },
+        {
+          "code": "CIS 400",
+          "title": "Probability for Computing",
+          "college": "College of San Mateo"
+        },
+        {
+          "code": "MATH 100",
+          "title": "Mathematics for AI",
+          "college": "Laney College"
+        }
+      ]
+    },
+    {
+      "topic": "Physics & Sciences",
+      "courses": [
+        {
+          "code": "PHYS 250",
+          "title": "Physics with Calculus I",
+          "college": "College of San Mateo"
+        },
+        {
+          "code": "PHYS 260",
+          "title": "Physics with Calculus II",
+          "college": "College of San Mateo"
+        },
+        {
+          "code": "PHYS 270",
+          "title": "Physics with Calculus III",
+          "college": "Skyline College"
+        },
+        {
+          "code": "ENGR 230",
+          "title": "Statics",
+          "college": "Cañada College"
+        },
+        {
+          "code": "CHEM 210",
+          "title": "General Chemistry I",
+          "college": "Cañada College"
+        },
+        {
+          "code": "BIOL 110",
+          "title": "Principles of Biology",
+          "college": "College of San Mateo"
+        }
+      ]
+    },
+    {
+      "topic": "Other",
+      "courses": [
+        {
+          "code": "ENGL 001A",
+          "title": "English Composition",
+          "college": "West Valley College"
+        },
+        {
+          "code": "ENGL 110",
+          "title": "Composition, Literature & Critical Thinking",
+          "college": "College of San Mateo"
+        },
+        {
+          "code": "COMM 004",
+          "title": "Small Group Discussion",
+          "college": "West Valley College"
+        },
+        {
+          "code": "LIBR 100",
+          "title": "Intro to Information Research (Honors)",
+          "college": "Cañada College"
+        },
+        {
+          "code": "ITAL 001",
+          "title": "Elementary Italian I",
+          "college": "De Anza College"
+        },
+        {
+          "code": "ITAL 002",
+          "title": "Elementary Italian II",
+          "college": "De Anza College"
+        },
+        {
+          "code": "ITAL 003",
+          "title": "Elementary Italian III",
+          "college": "De Anza College"
+        },
+        {
+          "code": "HIST 201",
+          "title": "United States History I",
+          "college": "Skyline College"
+        },
+        {
+          "code": "HIST 202",
+          "title": "United States History II",
+          "college": "Skyline College"
+        },
+        {
+          "code": "PLSC 210",
+          "title": "American Politics",
+          "college": "College of San Mateo"
+        },
+        {
+          "code": "ECON 100",
+          "title": "Principles of Macroeconomics",
+          "college": "Skyline College"
+        },
+        {
+          "code": "ETHN 109",
+          "title": "Borders and Crossings",
+          "college": "Skyline College"
+        },
+        {
+          "code": "PHIL 240",
+          "title": "Introduction to Ethics",
+          "college": "Skyline College"
+        },
+        {
+          "code": "ART 102",
+          "title": "History of Art II",
+          "college": "Skyline College"
         }
       ]
     }

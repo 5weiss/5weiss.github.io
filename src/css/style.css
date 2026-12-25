@@ -48,7 +48,7 @@
 }
 
 body {
-  max-width: 40rem;
+  max-width: 48rem;
   margin: 0 auto;
   padding: 2rem 1rem;
   font-family: system-ui, sans-serif;
@@ -87,6 +87,23 @@ nav {
 nav a[aria-current] {
   color: inherit;
   font-weight: 600;
+}
+
+.pitch {
+  font-size: 1.3rem;
+  line-height: 1.4;
+}
+
+/* Lists that open when clicked */
+.fold {
+  margin-top: 1.5rem;
+}
+
+.fold > summary {
+  margin-bottom: 0.75rem;
+  color: var(--link);
+  font-weight: 600;
+  cursor: pointer;
 }
 
 /* Keep headings from sitting beside the floated headshot */
@@ -139,10 +156,8 @@ footer {
   line-height: 1.35;
 }
 
-.course-list .code {
-  font-family: ui-monospace, monospace;
-  font-size: 0.85em;
-  color: var(--muted-strong);
+.course-list .at {
+  color: var(--muted);
 }
 
 .entries ul {
@@ -239,10 +254,8 @@ footer {
 
 /* Keep a tall picture from filling the whole screen */
 .project-page > .photo img {
-  width: auto;
-  max-width: 100%;
-  max-height: 34rem;
-  margin: 0 auto;
+  max-height: 38rem;
+  object-fit: contain;
 }
 
 @media (max-width: 30rem) {
@@ -290,7 +303,11 @@ footer {
   font-size: 0.95em;
 }
 
-.todo::before {
+.todo.unfinished::before {
+  content: "UNFINISHED: ";
+}
+
+.todo:not(.unfinished)::before {
   content: "TODO: ";
   font-weight: 600;
 }
@@ -494,7 +511,7 @@ h2.section {
 
 .headshot {
   float: right;
-  width: 9rem;
+  width: 11rem;
   margin: 0.25rem 0 1rem 1.5rem;
 }
 
@@ -567,4 +584,15 @@ h2.section.first {
   .skills dd {
     margin-bottom: 0.5rem;
   }
+}
+
+/* Summary at the top of each project page */
+
+.glance {
+  margin: 1rem 0;
+  padding: 0.75rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font-size: 0.95rem;
 }
