@@ -9,9 +9,10 @@
       }
     ],
     "meta": "Undergraduate research (URAP) with Prof. Amin Jazaeri · Fall 2026 – present",
-    "summary": "A remotely operated lab microscope, complete with live video, motorized stage control and focus, and autofocus, running on a Pi and an Arduino.",
+    "summary": "I put motors on a lab microscope so you can run it from a web page. It has live video, controls for the stage and focus, and autofocus, and it runs on a Raspberry Pi and an Arduino.",
     "images": [
       "microscope/hero",
+      "microscope/wiring-motors",
       "microscope/sample-1",
       "microscope/sample-2"
     ],
@@ -26,10 +27,11 @@
     "title": "Digi-Keymera: Digital Camera PCB",
     "page": "/projects/camera-pcb/",
     "meta": "IEEE HOPE, UC Berkeley · Fall 2026 · team project",
-    "summary": "A handheld digital camera designed from scratch: ESP32-S3, 5 MP camera, screen and microSD on a custom board and firmware.",
+    "summary": "My team designed a circuit board and turned it into a working handheld camera. It has an ESP32-S3, a screen and a microSD card, and it runs our own firmware.",
     "images": [
-      "camera-pcb/hero",
       "camera-pcb/assembled",
+      "camera-pcb/settings",
+      "camera-pcb/hero",
       "camera-pcb/layout-front"
     ],
     "points": [
@@ -37,6 +39,16 @@
       "Power stage: battery input, a 3.3 V regulator, and a constant-current driver for a high-power flash LED with its own thermal pad",
       "Made custom symbols and footprints for parts with no KiCad library, routed with power pours and stitching vias, and passed JLCPCB's manufacturability check",
       "Brought up the assembled board one subsystem at a time (display at 27 fps, SD card at about 1.4 MB/s), then wrote the camera firmware: live preview, shutter-button photos saved as JPEGs, a settings menu, photo review, and Wi-Fi sharing by QR code"
+    ]
+  },
+  {
+    "title": "Small Circuits",
+    "page": "/projects/boards/",
+    "meta": "Breadboards and KiCad · Fall 2026 – present",
+    "summary": "Some smaller circuits I've designed. So far there's an analog computer that simulates a weight on a spring, a guitar treble booster, and a light sensor board that uses an LED to tell light from dark.",
+    "images": [
+      "boards/light-sensor",
+      "boards/treble-booster"
     ]
   },
   {
@@ -59,7 +71,7 @@
       }
     ],
     "meta": "GamesCrafters, UC Berkeley · Fall 2026 · team of 3",
-    "summary": "Built and strongly solved the hex-grid strategy game Bug for GamesCrafters.",
+    "summary": "Two teammates and I programmed a hex-grid strategy game called Bug for GamesCrafters, then strongly solved it, so we know who wins from every position.",
     "images": [
       "bug/move-values",
       "bug/terminal"
@@ -74,7 +86,7 @@
     "title": "Homelab",
     "page": "/projects/homelab/",
     "meta": "Personal project · Fall 2026",
-    "summary": "Old laptops, a Raspberry Pi and a cloud server joined into one private network. Runs a shared drive, game servers, nightly backups and a live dashboard.",
+    "summary": "I connected my old laptops, a Raspberry Pi and a cloud server into one private network. I use it for a shared drive, a Minecraft server and nightly backups, and I made a dashboard to keep an eye on it all.",
     "images": [
       "homelab/hero"
     ],
@@ -97,7 +109,7 @@
       }
     ],
     "meta": "Open source · small team · 2023 – present",
-    "summary": "An open-source Hypixel proxy that sits between your Minecraft client and the server, fetching additional API data, QOL features, and live game broadcasting.",
+    "summary": "Proxhy is an open-source proxy for Hypixel, a Minecraft server. It sits between your game and the server and adds things like player stats, QOL features and live game broadcasting.",
     "images": [
       "proxhy/hero"
     ],
@@ -111,18 +123,17 @@
     "title": "Game of Life on an FPGA",
     "url": "https://github.com/Shaun475/GameOfLife",
     "meta": "With a friend · Fall 2026",
-    "summary": "Conway's Game of Life on a Tang Nano 9K FPGA, shown on a monitor over HDMI at 640×480. The FPGA generates the video signal itself, stores the grid (up to 640×480 cells) in its block RAM, and updates it 15 times a second between frames, so the picture never tears. Built with a friend; I contributed to the Verilog, hardware wiring, and testing."
+    "summary": "This runs Conway's Game of Life on a Tang Nano 9K FPGA and shows it on a monitor over HDMI at 640×480. The FPGA generates the video signal itself, stores the grid (up to 640×480 cells) in its block RAM, and updates it 15 times a second between frames, so the picture never tears. I built it with a friend. We wrote a lot of the Verilog together, and a bunch of it came from online guides. My friend wrote the Game of Life logic, and I worked on the HDMI output, wiring, and testing."
   },
   {
     "title": "Ball Balancer",
     "meta": "Spring 2026",
-    "summary": "Built and programmed a self-righting ball balancing machine, using a camera to automatically adjust three stepper motors using PID to keep a ball stable on a small platform."
+    "summary": "A camera tracks a ball on a small platform, and a PID loop tilts the platform with three stepper motors to keep the ball from rolling off. A couple of my friends built it for their engineering class, and I helped with the motor wiring, camera sensing, PID, and tuning / testing."
   },
   {
     "title": "Mighty Blad: Arcade Reaction Game",
     "meta": "Microcontrollers final project · Spring 2026 · team of 3",
-    "summary": "A one-button game based on the arcade game Cyclone: a light bounces across five LEDs every 150 ms, and you win by stopping it on the middle one. Written in C++ for an Arduino, with the lights driven by a hardware timer interrupt set up directly through the chip's registers, and the buzzer moved to a second timer so the sound wouldn't throw off the lights.",
-    "archive": true
+    "summary": "This is a one-button game based on the arcade game Cyclone. A light bounces across five LEDs every 150 ms, and you win by stopping it on the middle one. We wrote it in C++ for an Arduino, and the lights run off a hardware timer interrupt that we set up directly through the chip's registers. We tried Timer0 first, but the Arduino needs it for delay() and millis(), so we moved the lights to Timer2. Then the buzzer threw them off, because tone() uses Timer2 too, so we moved the sound to Timer1."
   },
   {
     "title": "Balatro RL model",
@@ -133,7 +144,7 @@
   {
     "title": "Concurrent Enrollment Handbook",
     "meta": "Concurrent Enrollment Program · Summer 2026",
-    "summary": "A wiki template a school fills in to answer students' questions about taking college classes in high school: eleven starter articles, school details set once in a single file, and a design styled like school paperwork.",
+    "summary": "I made a wiki template that schools can fill in to answer students' questions about taking college classes in high school. It comes with eleven starter articles, the school's details all go in one file, and it's styled to look like school paperwork.",
     "archive": true
   },
   {
@@ -145,7 +156,7 @@
   {
     "title": "Stride sensor",
     "meta": "Spring 2024",
-    "summary": "Arduino equipped with a gyroscope to automatically measure strides. Sent gyroscopic data to a computer to analyze and look for stride anomalies.",
+    "summary": "I used an Arduino and a gyroscope to measure strides automatically. It sent the data to a computer, which looked for anything unusual.",
     "archive": true
   }
 ]

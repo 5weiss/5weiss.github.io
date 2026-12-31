@@ -9,7 +9,7 @@ glance:
 
 {% photo "bug/hero", "Bug being played in GamesmanUni, with a graph of who is winning after each move", "Bug in GamesmanUni. Green moves win, dark red moves lose." %}
 
-Built and strongly solved the hex-grid strategy game Bug for GamesmanUni, where every move shows whether it wins or loses.
+Two teammates and I programmed a hex-grid strategy game called Bug and strongly solved it. You can play it in GamesmanUni, which shows you whether each move wins or loses.
 
 GamesCrafters is an applied and computational game theory research group here at Berkeley. Our project for this semester was to replicate and strongly solve a board game; we picked Bug since we thought it would be "simple" (it was not). The game is played on a hexagonal grid, with 19 tiles. The last player to place a tile loses.
 
@@ -27,7 +27,7 @@ Bug is played on a board of 19 hexagons. Players take turns placing a piece to s
 - **Storing a position:** each player's pieces are a 19-bit number, with one bit for each cell. That makes checks a few fast bit operations instead of loops over the board.
 - **Symmetry:** the board looks the same after 6 rotations and their mirror images, so up to 12 positions are really the same one. We turn each position to one standard orientation so we can solve it only once.
 - **Size:** the regular game has 77,340,447 positions, counting symmetric ones once. The solve took about a day in total on my friend's computer, and a similar amount for the misere version.
-- **Result:** the first player wins in 26 moves if both sides play perfectly, but only by opening in the middle of one of the board's six sides. Every other move leads to a forcing win by the second player.
+- **Result:** the first player wins in 26 moves if both sides play perfectly, but only by opening in the middle of one of the board's six sides. Every other move leads to a forced win by the second player.
 
 ## The interface
 
@@ -39,6 +39,11 @@ Bug is played on a board of 19 hexagons. Players take turns placing a piece to s
 - As an intermediary to test the game before creating a full web interface, we created a terminal interface. It has full playable functionality, and it labels each cell with its row and column: a move is a number like 23 (or several, like 42 33, when a bug eats and grows).
 - The web interface draws the board from a short string: whose turn it is, then one character for each of the 19 cells (`b`, `r` or `-` for empty). A turn can take several clicks, since a bug that eats also has to grow, so the solver also handles half-finished turns: it remembers where the turn started and which cells you've picked so far, and shows whether each next click wins or loses.
 - To put the pieces in the right place, we gave the interface the coordinates of all 19 hexagon centers on the board image and then scaled the red and blue tiles to fill each one.
+
+## My part
+
+- Wrote how positions are shown: a text-mode hex board for the terminal, and the position strings the web interface draws, including turns that are only partly done.
+- Lined up the pieces on the board art, and fixed position parsing and game replay.
 
 ## What I learned
 

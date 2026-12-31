@@ -39,8 +39,8 @@ I love teaching! I've worked as a teacher in many capacities over the years, and
 
 ### Makerspace robotics classes, Redwood City Library
 
-- While working at the Redwood City Library makerspace, I helped teach LEGO Robotics, CAD, and 3d printing classes to students of all ages. This was my favorite part of the job; I normally helped just a few people at a time, but here I was able to help dozens at once. I quickly learned, however, that teaching multiple people required a lot more bandwidth than working with small groups; I had to juggle this on top of supervising the makerspace and other responsibilities.
-- I also created some curriculum for a summer Lego Robotics program; every two weeks, we had a session focusing on a different technology. I created a lesson focused around using robotic arms to manipulate objects, and taught it to a class of about 15 kids aged K-8.
+- While working at the Redwood City Library makerspace, I helped teach LEGO Robotics, CAD, and 3D printing classes to students of all ages. This was my favorite part of the job; I normally helped just a few people at a time, but here I was able to help dozens at once. I quickly learned, however, that teaching multiple people required a lot more bandwidth than working with small groups; I had to juggle this on top of supervising the makerspace and other responsibilities.
+- I also created some curriculum for a summer Lego Robotics program; every two weeks, we had a session focusing on a different technology. I created a lesson focused around using robotic arms to manipulate objects, and taught it to a class of about 20 kids aged K-8.
 
 ### STEM workshops, FRC Team 5940
 

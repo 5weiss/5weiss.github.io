@@ -29,9 +29,9 @@ The design is split into blocks: power, the ESP32, the flash driver, controls (s
 {% photo "camera-pcb/layout-back", "KiCad render of the board, back" %}
 </div>
 
-- Two layers, about 91 × 104 mm, with the screen on the back like a real camera.
-- 20 mil traces for power and 10 mil for signals, copper pours for ground and the 5 V and 3.3 V rails, and stitching vias (110 vias in all).
-- A copper heat sink under the flash LED, which draws about 670 mA at full power.
+- The board has two layers and is about 91 × 104 mm. The screen is on the back, like on a real camera.
+- We used 20 mil traces for power and 10 mil for signals, with copper pours for ground and the 5 V and 3.3 V rails. There are 110 vias in all, including the stitching vias.
+- There's a copper heat sink under the flash LED, since it draws about 670 mA at full power.
 - The first camera footprint was wrong, which left about 9 connections missing, so we redid the layout. Other fixes included the ESP32's antenna hanging over the board edge, clearance errors, and a resistor moved to pass JLCPCB's manufacturing check. We also switched to a through-hole USB-C connector.
 - Another issue from the layout was that the screen was on the same side as the camera. To make the camera more usable, we moved the screen to the back side of the PCB.
 - Several parts had no KiCad footprint, including the power chips, USB-C connector, display module and camera breakout. We made these parts in KiCad by ourselves, but that took a lot of work that could have been solved by choosing better parts.
@@ -55,9 +55,9 @@ One major hurdle we had to overcome was the flash LED. We had to get a high-powe
 
 - **Timeline:** the final board was done on Nov 5; bring-up and firmware took about 3 days in December.
 - I made a **separate test program** for each part of the board: USB and the buttons first, then the screen (27 fps), then the SD card (about 1.4 MB/s writing), then the camera, and finally the full camera app.
-- **PSRAM Issue** the ESP32 module on the board turned out to have no PSRAM, the extra memory we had orinally worked into our design. Frame buffers had to fit in the chip's own RAM, which limits photos to 1280 × 1024 and the preview to a single buffer.
+- **PSRAM issue:** the ESP32 module on the board turned out to have no PSRAM, the extra memory we had originally worked into our design. Frame buffers had to fit in the chip's own RAM, which limits photos to 1280 × 1024 and the preview to a single buffer.
 - **Faster preview:** by changing the camera sensor's clock multiplier, the live preview went from 3.8 to 11.8 fps. Faster settings worked too, but the picture got dark and streaky indoors because each frame had less time to expose.
-- **The camera app** runs on one shutter button and one knob. Tap to take a photo, hold for settings, turn the knob for brightness. Photos are saved as JPEGs with the right orientation tag, and settings like photo size, self-timer and a rule-of-thirds grid are kept after power-off.
+- **The camera app** runs on one shutter button and one knob. You tap the button to take a photo or hold it to open the settings, and the knob changes the brightness. Photos are saved as JPEGs with the right orientation tag, and settings like photo size, self-timer and a rule-of-thirds grid are kept after power-off.
 - **Wi-Fi sharing:** the camera becomes its own Wi-Fi network and shows a QR code. Scan it with a phone to join, then a second QR code opens a page with every photo, where you can view, download or delete them, or download them all as one ZIP file.
 
 ## Photos taken with it
@@ -70,6 +70,12 @@ One major hurdle we had to overcome was the flash LED. We had to get a high-powe
 {% photo "camera-pcb/shot-6", "Sunset light on a campus building" %}
 {% photo "camera-pcb/shot-1", "A selfie of three people in a lab, with two faces blurred" %}
 </div>
+
+## My part
+
+- **Footprints:** I added the ones for the battery connector, 3.3 V regulator, power switch, and boot and reset buttons.
+- **Layout:** I worked on both versions with my teammates: a lot of the passives and ICs, and the planes.
+- **Bring-up and firmware:** I brought the board up one part at a time with a test program for each, then made the full camera app. Claude wrote a lot of the code.
 
 ## What I'd change
 

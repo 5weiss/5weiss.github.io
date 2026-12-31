@@ -12,7 +12,7 @@ glance:
 <figcaption>The Proxhy trailer, made by Dukky, another contributor</figcaption>
 </figure>
 
-An open-source Hypixel proxy that sits between your Minecraft client and the server, fetching additional API data, QOL features, and live game broadcasting.
+Proxhy is an open-source proxy for Hypixel, a Minecraft server. It sits between your game and the server and adds things like player stats, QOL features and live game broadcasting.
 
 During the summer of 2023, me and a friend saw a proxy for one of our favorite Minecraft servers. We realized that a simplistic version wouldn't be so hard to implement, and so we started creating one. The project has evolved a ton over the years, from just a simple proxy displaying some additional data to a full-fledged application with live game broadcasting, integration with several APIs (for stat checking, cheater detection, and data logging), and hundreds of additional QOL commands.
 
@@ -32,16 +32,17 @@ During the summer of 2023, me and a friend saw a proxy for one of our favorite M
 
 {% photo "proxhy/tab-list", "The Bed Wars player list with each player's level and final kill/death ratio beside their name", "The player list mid-game, with everyone's level and final kill/death ratio added (other players' names blurred)" %}
 
-- `/sc` (stat check): any player's Bed Wars or SkyWars stats in chat, color-coded by how good they are
-- Live broadcasting: friends can watch your game live, connected peer-to-peer without sharing IP addresses
-- Bed Wars quality-of-life features, like height-limit warnings and `/rq` to requeue your last game
-- Cheater detection: players tagged as cheaters in community databases are flagged and displayed to players
+- `/sc` (stat check) shows any player's Bed Wars or SkyWars stats in chat, color-coded by how good they are.
+- With live broadcasting, your friends can watch your game as you play. It connects peer-to-peer, but nobody's IP address gets shared.
+- There are some quality-of-life features for Bed Wars, like height-limit warnings and `/rq` to requeue your last game.
+- It checks community databases for known cheaters and tells you if one is in your game.
 
 ## My part
 
 - Wrote the first version of `/sc`: Bed Wars and SkyWars stats with prestige stars colored by level, each player's chosen SkyWars prestige icon (40+ of them), and rank tags, including special ranks like YouTube and Game Master.
 - Added some of the first QOL features: a toggle to hide lobby join messages and automatic messaging, in the project's first week.
 - Co-authored features like async functioning, additional API calls, and visual cues.
+- A lot of my code isn't under my name on GitHub. I didn't have a laptop then, so I went over to my friend's house to work on it with him.
 - Most testing was through playing the game; we tried out features in real time and in real games. However, testing broadcasting was much harder since it's very easy to get packet drift; testing for that took weeks.
 
 ## What I learned

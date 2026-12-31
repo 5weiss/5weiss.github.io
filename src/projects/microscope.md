@@ -9,11 +9,11 @@ glance:
 
 {% photo "microscope/hero", "The AmScope microscope on a lab bench" %}
 
-This is a remote-controlled lab microscope: an AmScope microscope with motors on the stage and the focus knob, run from a web page. From a browser you can watch the live picture, move around the slide, focus by hand or with autofocus, and save full-resolution photos.
+I put motors on the stage and focus knob of an AmScope lab microscope so that you can control it from a web page. You can watch the live picture, move around the slide, focus it yourself or use autofocus, and save full-resolution photos.
 
 ## The goal
 
-The main goal was to create a remote lab experiment for a fairly low budget. Other than the microscope, everything was done with cheap, off-the-shelf components, with fairly simple wiring and open-source programming. The Pi is the second largest expense (after the microscope), and it can be hooked up to several Nanos to control multiple microscopes. The 3d prints required are also fairly simple, and can be done in any printer.
+The main goal was to create a remote lab experiment for a fairly low budget. Other than the microscope, everything was done with cheap, off-the-shelf components, with fairly simple wiring and open-source programming. The Pi is the second largest expense (after the microscope), and it can be hooked up to several Nanos to control multiple microscopes. The 3D prints required are also fairly simple, and can be done on any printer.
 
 ## Hardware
 
@@ -33,8 +33,8 @@ The main goal was to create a remote lab experiment for a fairly low budget. Oth
 
 {% photo "microscope/web-app", "Screenshot of the web app: live view beside the controls" %}
 
-- **Code:** Python (FastAPI, OpenCV, NumPy) on the Pi, C++ firmware on the Nano and a plain HTML/JavaScript page, about 1,600 lines in total and mostly written from scratch.
-- **Live view** next to the controls, in two modes: *Smooth* (872 × 654, up to 25 fps) or *Sharp* (1744 × 1308, up to 8 fps). The app interfaces with the camera directly through Amscope's SDK.
+- **Code:** Python (FastAPI, OpenCV, NumPy) on the Pi, C++ firmware on the Nano and a plain HTML/JavaScript page, about 1,600 lines in total. Claude wrote a lot of it, but I wrote parts throughout and know how it all fits together.
+- **Live view** next to the controls, in two modes: *Smooth* (872 × 654, up to 25 fps) or *Sharp* (1744 × 1308, up to 8 fps). The app interfaces with the camera directly through AmScope's SDK.
 - **Slow connections:** a *Light* video mode sends smaller pictures one at a time. This is helpful for slow connections, improving bitrate and minimizing dropped frames / stuttering.
 - **Stage controls:** arrow buttons or keyboard, fine to coarse step sizes, a stop-everything button (Space) and "set zero here".
 - **Pictures:** snapshots at the camera's full 3488 × 2616, a gallery to browse them at full size, and brightness, white balance and crosshair controls.

@@ -1,6 +1,6 @@
 [
   { "label": "Programming", "items": "Python, C/C++, Verilog, MATLAB" },
-  { "label": "Hardware", "items": "Circuit design, KiCad, FPGA, oscilloscopes, multimeters" },
+  { "label": "Hardware", "items": "Circuit design, KiCad, LTspice, FPGA, oscilloscopes, multimeters" },
   { "label": "Embedded", "items": "Arduino, Raspberry Pi, ESP32" },
   { "label": "Tools", "items": "Git, Linux / Bash, FastAPI, OpenCV, NumPy, PyTorch, Matplotlib, CAD / 3D design" },
   { "label": "Languages", "items": "English, Spanish (California Seal of Biliteracy), Italian" }
